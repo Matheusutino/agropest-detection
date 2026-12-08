@@ -1,0 +1,5591 @@
+{
+  "info": {
+    "description": "INSECT12C benchmark (dataset=insect12c)"
+  },
+  "images": [
+    {
+      "id": 14,
+      "file_name": "I12C_img14.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img14",
+      "global_image_id": "I12C_img14"
+    },
+    {
+      "id": 23,
+      "file_name": "I12C_img23.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img23",
+      "global_image_id": "I12C_img23"
+    },
+    {
+      "id": 24,
+      "file_name": "I12C_img24.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img24",
+      "global_image_id": "I12C_img24"
+    },
+    {
+      "id": 25,
+      "file_name": "I12C_img25.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img25",
+      "global_image_id": "I12C_img25"
+    },
+    {
+      "id": 26,
+      "file_name": "I12C_img26.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img26",
+      "global_image_id": "I12C_img26"
+    },
+    {
+      "id": 30,
+      "file_name": "I12C_img30.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img30",
+      "global_image_id": "I12C_img30"
+    },
+    {
+      "id": 32,
+      "file_name": "I12C_img32.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img32",
+      "global_image_id": "I12C_img32"
+    },
+    {
+      "id": 47,
+      "file_name": "I12C_img47.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img47",
+      "global_image_id": "I12C_img47"
+    },
+    {
+      "id": 48,
+      "file_name": "I12C_img48.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img48",
+      "global_image_id": "I12C_img48"
+    },
+    {
+      "id": 53,
+      "file_name": "I12C_img53.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img53",
+      "global_image_id": "I12C_img53"
+    },
+    {
+      "id": 78,
+      "file_name": "I12C_img78.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img78",
+      "global_image_id": "I12C_img78"
+    },
+    {
+      "id": 81,
+      "file_name": "I12C_img81.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img81",
+      "global_image_id": "I12C_img81"
+    },
+    {
+      "id": 117,
+      "file_name": "I12C_img117.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img117",
+      "global_image_id": "I12C_img117"
+    },
+    {
+      "id": 133,
+      "file_name": "I12C_img133.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img133",
+      "global_image_id": "I12C_img133"
+    },
+    {
+      "id": 143,
+      "file_name": "I12C_img143.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img143",
+      "global_image_id": "I12C_img143"
+    },
+    {
+      "id": 156,
+      "file_name": "I12C_img156.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img156",
+      "global_image_id": "I12C_img156"
+    },
+    {
+      "id": 184,
+      "file_name": "I12C_img184.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img184",
+      "global_image_id": "I12C_img184"
+    },
+    {
+      "id": 192,
+      "file_name": "I12C_img192.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img192",
+      "global_image_id": "I12C_img192"
+    },
+    {
+      "id": 201,
+      "file_name": "I12C_img201.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img201",
+      "global_image_id": "I12C_img201"
+    },
+    {
+      "id": 208,
+      "file_name": "I12C_img208.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img208",
+      "global_image_id": "I12C_img208"
+    },
+    {
+      "id": 217,
+      "file_name": "I12C_img217.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img217",
+      "global_image_id": "I12C_img217"
+    },
+    {
+      "id": 218,
+      "file_name": "I12C_img218.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img218",
+      "global_image_id": "I12C_img218"
+    },
+    {
+      "id": 219,
+      "file_name": "I12C_img219.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img219",
+      "global_image_id": "I12C_img219"
+    },
+    {
+      "id": 238,
+      "file_name": "I12C_img238.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img238",
+      "global_image_id": "I12C_img238"
+    },
+    {
+      "id": 244,
+      "file_name": "I12C_img244.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img244",
+      "global_image_id": "I12C_img244"
+    },
+    {
+      "id": 248,
+      "file_name": "I12C_img248.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img248",
+      "global_image_id": "I12C_img248"
+    },
+    {
+      "id": 250,
+      "file_name": "I12C_img250.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img250",
+      "global_image_id": "I12C_img250"
+    },
+    {
+      "id": 262,
+      "file_name": "I12C_img262.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img262",
+      "global_image_id": "I12C_img262"
+    },
+    {
+      "id": 263,
+      "file_name": "I12C_img263.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img263",
+      "global_image_id": "I12C_img263"
+    },
+    {
+      "id": 266,
+      "file_name": "I12C_img266.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img266",
+      "global_image_id": "I12C_img266"
+    },
+    {
+      "id": 268,
+      "file_name": "I12C_img268.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img268",
+      "global_image_id": "I12C_img268"
+    },
+    {
+      "id": 271,
+      "file_name": "I12C_img271.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img271",
+      "global_image_id": "I12C_img271"
+    },
+    {
+      "id": 273,
+      "file_name": "I12C_img273.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img273",
+      "global_image_id": "I12C_img273"
+    },
+    {
+      "id": 288,
+      "file_name": "I12C_img288.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img288",
+      "global_image_id": "I12C_img288"
+    },
+    {
+      "id": 291,
+      "file_name": "I12C_img291.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img291",
+      "global_image_id": "I12C_img291"
+    },
+    {
+      "id": 326,
+      "file_name": "I12C_img326.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img326",
+      "global_image_id": "I12C_img326"
+    },
+    {
+      "id": 327,
+      "file_name": "I12C_img327.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img327",
+      "global_image_id": "I12C_img327"
+    },
+    {
+      "id": 363,
+      "file_name": "I12C_img363.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img363",
+      "global_image_id": "I12C_img363"
+    },
+    {
+      "id": 366,
+      "file_name": "I12C_img366.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img366",
+      "global_image_id": "I12C_img366"
+    },
+    {
+      "id": 371,
+      "file_name": "I12C_img371.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img371",
+      "global_image_id": "I12C_img371"
+    },
+    {
+      "id": 376,
+      "file_name": "I12C_img376.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img376",
+      "global_image_id": "I12C_img376"
+    },
+    {
+      "id": 385,
+      "file_name": "I12C_img385.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img385",
+      "global_image_id": "I12C_img385"
+    },
+    {
+      "id": 394,
+      "file_name": "I12C_img394.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img394",
+      "global_image_id": "I12C_img394"
+    },
+    {
+      "id": 410,
+      "file_name": "I12C_img410.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img410",
+      "global_image_id": "I12C_img410"
+    },
+    {
+      "id": 413,
+      "file_name": "I12C_img413.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img413",
+      "global_image_id": "I12C_img413"
+    },
+    {
+      "id": 449,
+      "file_name": "I12C_img449.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img449",
+      "global_image_id": "I12C_img449"
+    },
+    {
+      "id": 486,
+      "file_name": "I12C_img486.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img486",
+      "global_image_id": "I12C_img486"
+    },
+    {
+      "id": 498,
+      "file_name": "I12C_img498.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img498",
+      "global_image_id": "I12C_img498"
+    },
+    {
+      "id": 516,
+      "file_name": "I12C_img516.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img516",
+      "global_image_id": "I12C_img516"
+    },
+    {
+      "id": 517,
+      "file_name": "I12C_img517.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img517",
+      "global_image_id": "I12C_img517"
+    },
+    {
+      "id": 529,
+      "file_name": "I12C_img529.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img529",
+      "global_image_id": "I12C_img529"
+    },
+    {
+      "id": 532,
+      "file_name": "I12C_img532.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img532",
+      "global_image_id": "I12C_img532"
+    },
+    {
+      "id": 533,
+      "file_name": "I12C_img533.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img533",
+      "global_image_id": "I12C_img533"
+    },
+    {
+      "id": 565,
+      "file_name": "I12C_img565.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img565",
+      "global_image_id": "I12C_img565"
+    },
+    {
+      "id": 575,
+      "file_name": "I12C_img575.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img575",
+      "global_image_id": "I12C_img575"
+    },
+    {
+      "id": 614,
+      "file_name": "I12C_img614.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img614",
+      "global_image_id": "I12C_img614"
+    },
+    {
+      "id": 618,
+      "file_name": "I12C_img618.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img618",
+      "global_image_id": "I12C_img618"
+    },
+    {
+      "id": 625,
+      "file_name": "I12C_img625.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img625",
+      "global_image_id": "I12C_img625"
+    },
+    {
+      "id": 626,
+      "file_name": "I12C_img626.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img626",
+      "global_image_id": "I12C_img626"
+    },
+    {
+      "id": 627,
+      "file_name": "I12C_img627.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img627",
+      "global_image_id": "I12C_img627"
+    },
+    {
+      "id": 630,
+      "file_name": "I12C_img630.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img630",
+      "global_image_id": "I12C_img630"
+    },
+    {
+      "id": 647,
+      "file_name": "I12C_img647.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img647",
+      "global_image_id": "I12C_img647"
+    },
+    {
+      "id": 648,
+      "file_name": "I12C_img648.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img648",
+      "global_image_id": "I12C_img648"
+    },
+    {
+      "id": 651,
+      "file_name": "I12C_img651.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img651",
+      "global_image_id": "I12C_img651"
+    },
+    {
+      "id": 663,
+      "file_name": "I12C_img663.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img663",
+      "global_image_id": "I12C_img663"
+    },
+    {
+      "id": 671,
+      "file_name": "I12C_img671.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img671",
+      "global_image_id": "I12C_img671"
+    },
+    {
+      "id": 686,
+      "file_name": "I12C_img686.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img686",
+      "global_image_id": "I12C_img686"
+    },
+    {
+      "id": 695,
+      "file_name": "I12C_img695.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img695",
+      "global_image_id": "I12C_img695"
+    },
+    {
+      "id": 724,
+      "file_name": "I12C_img724.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img724",
+      "global_image_id": "I12C_img724"
+    },
+    {
+      "id": 728,
+      "file_name": "I12C_img728.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img728",
+      "global_image_id": "I12C_img728"
+    },
+    {
+      "id": 736,
+      "file_name": "I12C_img736.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img736",
+      "global_image_id": "I12C_img736"
+    },
+    {
+      "id": 737,
+      "file_name": "I12C_img737.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img737",
+      "global_image_id": "I12C_img737"
+    },
+    {
+      "id": 747,
+      "file_name": "I12C_img747.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img747",
+      "global_image_id": "I12C_img747"
+    },
+    {
+      "id": 750,
+      "file_name": "I12C_img750.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img750",
+      "global_image_id": "I12C_img750"
+    },
+    {
+      "id": 773,
+      "file_name": "I12C_img773.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img773",
+      "global_image_id": "I12C_img773"
+    },
+    {
+      "id": 790,
+      "file_name": "I12C_img790.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img790",
+      "global_image_id": "I12C_img790"
+    },
+    {
+      "id": 793,
+      "file_name": "I12C_img793.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img793",
+      "global_image_id": "I12C_img793"
+    },
+    {
+      "id": 805,
+      "file_name": "I12C_img805.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img805",
+      "global_image_id": "I12C_img805"
+    },
+    {
+      "id": 821,
+      "file_name": "I12C_img821.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img821",
+      "global_image_id": "I12C_img821"
+    },
+    {
+      "id": 823,
+      "file_name": "I12C_img823.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img823",
+      "global_image_id": "I12C_img823"
+    },
+    {
+      "id": 825,
+      "file_name": "I12C_img825.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img825",
+      "global_image_id": "I12C_img825"
+    },
+    {
+      "id": 832,
+      "file_name": "I12C_img832.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img832",
+      "global_image_id": "I12C_img832"
+    },
+    {
+      "id": 843,
+      "file_name": "I12C_img843.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img843",
+      "global_image_id": "I12C_img843"
+    },
+    {
+      "id": 853,
+      "file_name": "I12C_img853.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img853",
+      "global_image_id": "I12C_img853"
+    },
+    {
+      "id": 854,
+      "file_name": "I12C_img854.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img854",
+      "global_image_id": "I12C_img854"
+    },
+    {
+      "id": 855,
+      "file_name": "I12C_img855.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img855",
+      "global_image_id": "I12C_img855"
+    },
+    {
+      "id": 889,
+      "file_name": "I12C_img889.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img889",
+      "global_image_id": "I12C_img889"
+    },
+    {
+      "id": 905,
+      "file_name": "I12C_img905.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img905",
+      "global_image_id": "I12C_img905"
+    },
+    {
+      "id": 908,
+      "file_name": "I12C_img908.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img908",
+      "global_image_id": "I12C_img908"
+    },
+    {
+      "id": 909,
+      "file_name": "I12C_img909.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img909",
+      "global_image_id": "I12C_img909"
+    },
+    {
+      "id": 939,
+      "file_name": "I12C_img939.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img939",
+      "global_image_id": "I12C_img939"
+    },
+    {
+      "id": 963,
+      "file_name": "I12C_img963.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img963",
+      "global_image_id": "I12C_img963"
+    },
+    {
+      "id": 967,
+      "file_name": "I12C_img967.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img967",
+      "global_image_id": "I12C_img967"
+    },
+    {
+      "id": 990,
+      "file_name": "I12C_img990.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img990",
+      "global_image_id": "I12C_img990"
+    },
+    {
+      "id": 992,
+      "file_name": "I12C_img992.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img992",
+      "global_image_id": "I12C_img992"
+    },
+    {
+      "id": 1002,
+      "file_name": "I12C_img1002.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1002",
+      "global_image_id": "I12C_img1002"
+    },
+    {
+      "id": 1005,
+      "file_name": "I12C_img1005.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1005",
+      "global_image_id": "I12C_img1005"
+    },
+    {
+      "id": 1024,
+      "file_name": "I12C_img1024.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1024",
+      "global_image_id": "I12C_img1024"
+    },
+    {
+      "id": 1027,
+      "file_name": "I12C_img1027.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1027",
+      "global_image_id": "I12C_img1027"
+    },
+    {
+      "id": 1028,
+      "file_name": "I12C_img1028.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1028",
+      "global_image_id": "I12C_img1028"
+    },
+    {
+      "id": 1031,
+      "file_name": "I12C_img1031.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1031",
+      "global_image_id": "I12C_img1031"
+    },
+    {
+      "id": 1049,
+      "file_name": "I12C_img1049.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1049",
+      "global_image_id": "I12C_img1049"
+    },
+    {
+      "id": 1051,
+      "file_name": "I12C_img1051.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1051",
+      "global_image_id": "I12C_img1051"
+    },
+    {
+      "id": 1054,
+      "file_name": "I12C_img1054.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1054",
+      "global_image_id": "I12C_img1054"
+    },
+    {
+      "id": 1055,
+      "file_name": "I12C_img1055.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1055",
+      "global_image_id": "I12C_img1055"
+    },
+    {
+      "id": 1058,
+      "file_name": "I12C_img1058.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1058",
+      "global_image_id": "I12C_img1058"
+    },
+    {
+      "id": 1061,
+      "file_name": "I12C_img1061.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1061",
+      "global_image_id": "I12C_img1061"
+    },
+    {
+      "id": 1066,
+      "file_name": "I12C_img1066.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1066",
+      "global_image_id": "I12C_img1066"
+    },
+    {
+      "id": 1077,
+      "file_name": "I12C_img1077.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1077",
+      "global_image_id": "I12C_img1077"
+    },
+    {
+      "id": 1086,
+      "file_name": "I12C_img1086.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1086",
+      "global_image_id": "I12C_img1086"
+    },
+    {
+      "id": 1088,
+      "file_name": "I12C_img1088.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1088",
+      "global_image_id": "I12C_img1088"
+    },
+    {
+      "id": 1100,
+      "file_name": "I12C_img1100.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1100",
+      "global_image_id": "I12C_img1100"
+    },
+    {
+      "id": 1105,
+      "file_name": "I12C_img1105.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1105",
+      "global_image_id": "I12C_img1105"
+    },
+    {
+      "id": 1114,
+      "file_name": "I12C_img1114.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1114",
+      "global_image_id": "I12C_img1114"
+    },
+    {
+      "id": 1130,
+      "file_name": "I12C_img1130.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1130",
+      "global_image_id": "I12C_img1130"
+    },
+    {
+      "id": 1155,
+      "file_name": "I12C_img1155.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1155",
+      "global_image_id": "I12C_img1155"
+    },
+    {
+      "id": 1163,
+      "file_name": "I12C_img1163.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1163",
+      "global_image_id": "I12C_img1163"
+    },
+    {
+      "id": 1165,
+      "file_name": "I12C_img1165.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1165",
+      "global_image_id": "I12C_img1165"
+    },
+    {
+      "id": 1186,
+      "file_name": "I12C_img1186.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1186",
+      "global_image_id": "I12C_img1186"
+    },
+    {
+      "id": 1207,
+      "file_name": "I12C_img1207.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1207",
+      "global_image_id": "I12C_img1207"
+    },
+    {
+      "id": 1256,
+      "file_name": "I12C_img1256.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1256",
+      "global_image_id": "I12C_img1256"
+    },
+    {
+      "id": 1261,
+      "file_name": "I12C_img1261.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1261",
+      "global_image_id": "I12C_img1261"
+    },
+    {
+      "id": 1263,
+      "file_name": "I12C_img1263.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1263",
+      "global_image_id": "I12C_img1263"
+    },
+    {
+      "id": 1265,
+      "file_name": "I12C_img1265.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1265",
+      "global_image_id": "I12C_img1265"
+    },
+    {
+      "id": 1266,
+      "file_name": "I12C_img1266.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1266",
+      "global_image_id": "I12C_img1266"
+    },
+    {
+      "id": 1281,
+      "file_name": "I12C_img1281.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1281",
+      "global_image_id": "I12C_img1281"
+    },
+    {
+      "id": 1287,
+      "file_name": "I12C_img1287.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1287",
+      "global_image_id": "I12C_img1287"
+    },
+    {
+      "id": 1294,
+      "file_name": "I12C_img1294.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1294",
+      "global_image_id": "I12C_img1294"
+    },
+    {
+      "id": 1295,
+      "file_name": "I12C_img1295.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1295",
+      "global_image_id": "I12C_img1295"
+    },
+    {
+      "id": 1339,
+      "file_name": "I12C_img1339.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1339",
+      "global_image_id": "I12C_img1339"
+    },
+    {
+      "id": 1340,
+      "file_name": "I12C_img1340.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1340",
+      "global_image_id": "I12C_img1340"
+    },
+    {
+      "id": 1353,
+      "file_name": "I12C_img1353.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1353",
+      "global_image_id": "I12C_img1353"
+    },
+    {
+      "id": 1364,
+      "file_name": "I12C_img1364.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1364",
+      "global_image_id": "I12C_img1364"
+    },
+    {
+      "id": 1371,
+      "file_name": "I12C_img1371.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1371",
+      "global_image_id": "I12C_img1371"
+    },
+    {
+      "id": 1372,
+      "file_name": "I12C_img1372.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1372",
+      "global_image_id": "I12C_img1372"
+    },
+    {
+      "id": 1380,
+      "file_name": "I12C_img1380.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1380",
+      "global_image_id": "I12C_img1380"
+    },
+    {
+      "id": 1386,
+      "file_name": "I12C_img1386.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1386",
+      "global_image_id": "I12C_img1386"
+    },
+    {
+      "id": 1390,
+      "file_name": "I12C_img1390.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1390",
+      "global_image_id": "I12C_img1390"
+    },
+    {
+      "id": 1391,
+      "file_name": "I12C_img1391.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1391",
+      "global_image_id": "I12C_img1391"
+    },
+    {
+      "id": 1412,
+      "file_name": "I12C_img1412.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1412",
+      "global_image_id": "I12C_img1412"
+    },
+    {
+      "id": 1422,
+      "file_name": "I12C_img1422.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1422",
+      "global_image_id": "I12C_img1422"
+    },
+    {
+      "id": 1432,
+      "file_name": "I12C_img1432.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1432",
+      "global_image_id": "I12C_img1432"
+    },
+    {
+      "id": 1470,
+      "file_name": "I12C_img1470.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1470",
+      "global_image_id": "I12C_img1470"
+    },
+    {
+      "id": 1471,
+      "file_name": "I12C_img1471.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1471",
+      "global_image_id": "I12C_img1471"
+    },
+    {
+      "id": 1473,
+      "file_name": "I12C_img1473.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1473",
+      "global_image_id": "I12C_img1473"
+    },
+    {
+      "id": 1478,
+      "file_name": "I12C_img1478.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1478",
+      "global_image_id": "I12C_img1478"
+    },
+    {
+      "id": 1485,
+      "file_name": "I12C_img1485.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1485",
+      "global_image_id": "I12C_img1485"
+    },
+    {
+      "id": 1486,
+      "file_name": "I12C_img1486.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1486",
+      "global_image_id": "I12C_img1486"
+    },
+    {
+      "id": 1487,
+      "file_name": "I12C_img1487.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1487",
+      "global_image_id": "I12C_img1487"
+    },
+    {
+      "id": 1502,
+      "file_name": "I12C_img1502.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1502",
+      "global_image_id": "I12C_img1502"
+    },
+    {
+      "id": 1505,
+      "file_name": "I12C_img1505.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1505",
+      "global_image_id": "I12C_img1505"
+    },
+    {
+      "id": 1506,
+      "file_name": "I12C_img1506.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1506",
+      "global_image_id": "I12C_img1506"
+    },
+    {
+      "id": 1510,
+      "file_name": "I12C_img1510.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1510",
+      "global_image_id": "I12C_img1510"
+    },
+    {
+      "id": 1525,
+      "file_name": "I12C_img1525.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1525",
+      "global_image_id": "I12C_img1525"
+    },
+    {
+      "id": 1542,
+      "file_name": "I12C_img1542.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1542",
+      "global_image_id": "I12C_img1542"
+    },
+    {
+      "id": 1550,
+      "file_name": "I12C_img1550.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1550",
+      "global_image_id": "I12C_img1550"
+    },
+    {
+      "id": 1551,
+      "file_name": "I12C_img1551.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1551",
+      "global_image_id": "I12C_img1551"
+    },
+    {
+      "id": 1553,
+      "file_name": "I12C_img1553.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1553",
+      "global_image_id": "I12C_img1553"
+    },
+    {
+      "id": 1567,
+      "file_name": "I12C_img1567.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1567",
+      "global_image_id": "I12C_img1567"
+    },
+    {
+      "id": 1572,
+      "file_name": "I12C_img1572.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1572",
+      "global_image_id": "I12C_img1572"
+    },
+    {
+      "id": 1588,
+      "file_name": "I12C_img1588.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1588",
+      "global_image_id": "I12C_img1588"
+    },
+    {
+      "id": 1600,
+      "file_name": "I12C_img1600.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1600",
+      "global_image_id": "I12C_img1600"
+    },
+    {
+      "id": 1617,
+      "file_name": "I12C_img1617.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1617",
+      "global_image_id": "I12C_img1617"
+    },
+    {
+      "id": 1629,
+      "file_name": "I12C_img1629.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1629",
+      "global_image_id": "I12C_img1629"
+    },
+    {
+      "id": 1633,
+      "file_name": "I12C_img1633.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1633",
+      "global_image_id": "I12C_img1633"
+    },
+    {
+      "id": 1640,
+      "file_name": "I12C_img1640.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1640",
+      "global_image_id": "I12C_img1640"
+    },
+    {
+      "id": 1645,
+      "file_name": "I12C_img1645.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1645",
+      "global_image_id": "I12C_img1645"
+    },
+    {
+      "id": 1649,
+      "file_name": "I12C_img1649.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1649",
+      "global_image_id": "I12C_img1649"
+    },
+    {
+      "id": 1660,
+      "file_name": "I12C_img1660.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1660",
+      "global_image_id": "I12C_img1660"
+    },
+    {
+      "id": 1686,
+      "file_name": "I12C_img1686.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1686",
+      "global_image_id": "I12C_img1686"
+    },
+    {
+      "id": 1689,
+      "file_name": "I12C_img1689.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1689",
+      "global_image_id": "I12C_img1689"
+    },
+    {
+      "id": 1702,
+      "file_name": "I12C_img1702.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1702",
+      "global_image_id": "I12C_img1702"
+    },
+    {
+      "id": 1714,
+      "file_name": "I12C_img1714.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1714",
+      "global_image_id": "I12C_img1714"
+    },
+    {
+      "id": 1716,
+      "file_name": "I12C_img1716.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1716",
+      "global_image_id": "I12C_img1716"
+    },
+    {
+      "id": 1752,
+      "file_name": "I12C_img1752.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1752",
+      "global_image_id": "I12C_img1752"
+    },
+    {
+      "id": 1755,
+      "file_name": "I12C_img1755.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1755",
+      "global_image_id": "I12C_img1755"
+    },
+    {
+      "id": 1767,
+      "file_name": "I12C_img1767.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1767",
+      "global_image_id": "I12C_img1767"
+    },
+    {
+      "id": 1771,
+      "file_name": "I12C_img1771.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1771",
+      "global_image_id": "I12C_img1771"
+    },
+    {
+      "id": 1784,
+      "file_name": "I12C_img1784.jpg",
+      "width": 600,
+      "height": 800,
+      "original_image_id": "img1784",
+      "global_image_id": "I12C_img1784"
+    },
+    {
+      "id": 1794,
+      "file_name": "I12C_img1794.jpg",
+      "width": 800,
+      "height": 600,
+      "original_image_id": "img1794",
+      "global_image_id": "I12C_img1794"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 22,
+      "image_id": 14,
+      "category_id": 0,
+      "bbox": [
+        344.0,
+        442.0,
+        31.0,
+        38.0
+      ],
+      "area": 1178.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img14:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 41,
+      "image_id": 23,
+      "category_id": 9,
+      "bbox": [
+        279.0,
+        216.0,
+        121.0,
+        159.0
+      ],
+      "area": 19239.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img23:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 42,
+      "image_id": 24,
+      "category_id": 6,
+      "bbox": [
+        219.0,
+        512.0,
+        62.0,
+        57.0
+      ],
+      "area": 3534.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img24:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 43,
+      "image_id": 25,
+      "category_id": 7,
+      "bbox": [
+        199.0,
+        203.0,
+        147.0,
+        116.0
+      ],
+      "area": 17052.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img25:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 44,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        27.0,
+        664.0,
+        57.0,
+        61.0
+      ],
+      "area": 3477.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img26:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 45,
+      "image_id": 26,
+      "category_id": 7,
+      "bbox": [
+        242.0,
+        352.0,
+        44.0,
+        111.0
+      ],
+      "area": 4884.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img26:1",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 50,
+      "image_id": 30,
+      "category_id": 9,
+      "bbox": [
+        308.0,
+        381.0,
+        39.0,
+        47.0
+      ],
+      "area": 1833.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img30:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 54,
+      "image_id": 32,
+      "category_id": 8,
+      "bbox": [
+        234.0,
+        276.0,
+        52.0,
+        57.0
+      ],
+      "area": 2964.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img32:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 55,
+      "image_id": 32,
+      "category_id": 7,
+      "bbox": [
+        301.0,
+        544.0,
+        71.0,
+        51.0
+      ],
+      "area": 3621.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img32:1",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 56,
+      "image_id": 32,
+      "category_id": 0,
+      "bbox": [
+        563.0,
+        456.0,
+        32.0,
+        33.0
+      ],
+      "area": 1056.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img32:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 57,
+      "image_id": 32,
+      "category_id": 6,
+      "bbox": [
+        390.0,
+        758.0,
+        17.0,
+        18.0
+      ],
+      "area": 306.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img32:3",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 78,
+      "image_id": 47,
+      "category_id": 4,
+      "bbox": [
+        261.0,
+        363.0,
+        46.0,
+        49.0
+      ],
+      "area": 2254.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img47:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 79,
+      "image_id": 47,
+      "category_id": 3,
+      "bbox": [
+        278.0,
+        608.0,
+        41.0,
+        34.0
+      ],
+      "area": 1394.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img47:1",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 80,
+      "image_id": 47,
+      "category_id": 1,
+      "bbox": [
+        444.0,
+        732.0,
+        42.0,
+        46.0
+      ],
+      "area": 1932.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img47:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 81,
+      "image_id": 48,
+      "category_id": 5,
+      "bbox": [
+        224.0,
+        378.0,
+        133.0,
+        114.0
+      ],
+      "area": 15162.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img48:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 88,
+      "image_id": 53,
+      "category_id": 5,
+      "bbox": [
+        272.0,
+        295.0,
+        96.0,
+        122.0
+      ],
+      "area": 11712.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img53:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 134,
+      "image_id": 78,
+      "category_id": 11,
+      "bbox": [
+        339.0,
+        237.0,
+        92.0,
+        77.0
+      ],
+      "area": 7084.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img78:0",
+      "original_class": "Nezara_viridula_ninfa"
+    },
+    {
+      "id": 135,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        195.0,
+        65.0,
+        44.0,
+        35.0
+      ],
+      "area": 1540.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img78:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 138,
+      "image_id": 81,
+      "category_id": 1,
+      "bbox": [
+        250.0,
+        428.0,
+        40.0,
+        46.0
+      ],
+      "area": 1840.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img81:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 189,
+      "image_id": 117,
+      "category_id": 5,
+      "bbox": [
+        1.0,
+        89.0,
+        76.0,
+        106.0
+      ],
+      "area": 8056.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img117:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 190,
+      "image_id": 117,
+      "category_id": 5,
+      "bbox": [
+        288.0,
+        266.0,
+        72.0,
+        76.0
+      ],
+      "area": 5472.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img117:1",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 191,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        410.0,
+        5.0,
+        31.0,
+        30.0
+      ],
+      "area": 930.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img117:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 221,
+      "image_id": 133,
+      "category_id": 5,
+      "bbox": [
+        157.0,
+        331.0,
+        92.0,
+        109.0
+      ],
+      "area": 10028.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img133:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 222,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        515.0,
+        435.0,
+        33.0,
+        33.0
+      ],
+      "area": 1089.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img133:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 235,
+      "image_id": 143,
+      "category_id": 7,
+      "bbox": [
+        488.0,
+        227.0,
+        111.0,
+        64.0
+      ],
+      "area": 7104.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img143:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 236,
+      "image_id": 143,
+      "category_id": 0,
+      "bbox": [
+        422.0,
+        1.0,
+        42.0,
+        28.0
+      ],
+      "area": 1176.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img143:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 237,
+      "image_id": 143,
+      "category_id": 0,
+      "bbox": [
+        148.0,
+        400.0,
+        40.0,
+        31.0
+      ],
+      "area": 1240.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img143:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 238,
+      "image_id": 143,
+      "category_id": 0,
+      "bbox": [
+        437.0,
+        554.0,
+        27.0,
+        34.0
+      ],
+      "area": 918.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img143:3",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 239,
+      "image_id": 143,
+      "category_id": 0,
+      "bbox": [
+        337.0,
+        68.0,
+        32.0,
+        38.0
+      ],
+      "area": 1216.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img143:4",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 240,
+      "image_id": 143,
+      "category_id": 0,
+      "bbox": [
+        290.0,
+        61.0,
+        33.0,
+        34.0
+      ],
+      "area": 1122.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img143:5",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 254,
+      "image_id": 156,
+      "category_id": 1,
+      "bbox": [
+        328.0,
+        344.0,
+        57.0,
+        48.0
+      ],
+      "area": 2736.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img156:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 306,
+      "image_id": 184,
+      "category_id": 5,
+      "bbox": [
+        297.0,
+        275.0,
+        43.0,
+        35.0
+      ],
+      "area": 1505.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img184:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 317,
+      "image_id": 192,
+      "category_id": 4,
+      "bbox": [
+        210.0,
+        408.0,
+        39.0,
+        42.0
+      ],
+      "area": 1638.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img192:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 336,
+      "image_id": 201,
+      "category_id": 5,
+      "bbox": [
+        229.0,
+        405.0,
+        98.0,
+        82.0
+      ],
+      "area": 8036.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img201:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 347,
+      "image_id": 208,
+      "category_id": 5,
+      "bbox": [
+        424.0,
+        295.0,
+        83.0,
+        77.0
+      ],
+      "area": 6391.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img208:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 359,
+      "image_id": 217,
+      "category_id": 3,
+      "bbox": [
+        272.0,
+        372.0,
+        85.0,
+        43.0
+      ],
+      "area": 3655.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img217:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 360,
+      "image_id": 218,
+      "category_id": 3,
+      "bbox": [
+        213.0,
+        363.0,
+        61.0,
+        57.0
+      ],
+      "area": 3477.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img218:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 361,
+      "image_id": 219,
+      "category_id": 3,
+      "bbox": [
+        201.0,
+        417.0,
+        87.0,
+        88.0
+      ],
+      "area": 7656.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img219:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 384,
+      "image_id": 238,
+      "category_id": 6,
+      "bbox": [
+        352.0,
+        364.0,
+        28.0,
+        25.0
+      ],
+      "area": 700.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img238:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 391,
+      "image_id": 244,
+      "category_id": 1,
+      "bbox": [
+        269.0,
+        260.0,
+        46.0,
+        61.0
+      ],
+      "area": 2806.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img244:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 398,
+      "image_id": 248,
+      "category_id": 3,
+      "bbox": [
+        240.0,
+        136.0,
+        74.0,
+        101.0
+      ],
+      "area": 7474.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img248:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 400,
+      "image_id": 250,
+      "category_id": 3,
+      "bbox": [
+        260.0,
+        430.0,
+        55.0,
+        58.0
+      ],
+      "area": 3190.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img250:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 416,
+      "image_id": 262,
+      "category_id": 3,
+      "bbox": [
+        267.0,
+        342.0,
+        82.0,
+        42.0
+      ],
+      "area": 3444.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img262:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 417,
+      "image_id": 263,
+      "category_id": 3,
+      "bbox": [
+        428.0,
+        214.0,
+        76.0,
+        41.0
+      ],
+      "area": 3116.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img263:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 420,
+      "image_id": 266,
+      "category_id": 3,
+      "bbox": [
+        361.0,
+        268.0,
+        64.0,
+        76.0
+      ],
+      "area": 4864.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img266:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 423,
+      "image_id": 268,
+      "category_id": 3,
+      "bbox": [
+        420.0,
+        244.0,
+        51.0,
+        61.0
+      ],
+      "area": 3111.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img268:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 427,
+      "image_id": 271,
+      "category_id": 7,
+      "bbox": [
+        221.0,
+        328.0,
+        69.0,
+        54.0
+      ],
+      "area": 3726.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img271:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 428,
+      "image_id": 271,
+      "category_id": 1,
+      "bbox": [
+        444.0,
+        764.0,
+        32.0,
+        29.0
+      ],
+      "area": 928.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img271:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 430,
+      "image_id": 273,
+      "category_id": 1,
+      "bbox": [
+        200.0,
+        425.0,
+        102.0,
+        104.0
+      ],
+      "area": 10608.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img273:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 451,
+      "image_id": 288,
+      "category_id": 2,
+      "bbox": [
+        199.0,
+        336.0,
+        181.0,
+        133.0
+      ],
+      "area": 24073.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img288:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 454,
+      "image_id": 291,
+      "category_id": 0,
+      "bbox": [
+        268.0,
+        417.0,
+        47.0,
+        53.0
+      ],
+      "area": 2491.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img291:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 499,
+      "image_id": 326,
+      "category_id": 3,
+      "bbox": [
+        262.0,
+        297.0,
+        76.0,
+        94.0
+      ],
+      "area": 7144.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img326:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 500,
+      "image_id": 327,
+      "category_id": 4,
+      "bbox": [
+        214.0,
+        406.0,
+        59.0,
+        47.0
+      ],
+      "area": 2773.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img327:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 541,
+      "image_id": 363,
+      "category_id": 8,
+      "bbox": [
+        145.0,
+        572.0,
+        77.0,
+        96.0
+      ],
+      "area": 7392.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img363:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 544,
+      "image_id": 366,
+      "category_id": 0,
+      "bbox": [
+        324.0,
+        431.0,
+        72.0,
+        71.0
+      ],
+      "area": 5112.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img366:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 549,
+      "image_id": 371,
+      "category_id": 3,
+      "bbox": [
+        285.0,
+        324.0,
+        112.0,
+        127.0
+      ],
+      "area": 14224.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img371:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 554,
+      "image_id": 376,
+      "category_id": 8,
+      "bbox": [
+        229.0,
+        365.0,
+        61.0,
+        56.0
+      ],
+      "area": 3416.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img376:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 563,
+      "image_id": 385,
+      "category_id": 3,
+      "bbox": [
+        278.0,
+        275.0,
+        69.0,
+        119.0
+      ],
+      "area": 8211.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img385:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 573,
+      "image_id": 394,
+      "category_id": 3,
+      "bbox": [
+        123.0,
+        293.0,
+        81.0,
+        58.0
+      ],
+      "area": 4698.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img394:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 602,
+      "image_id": 410,
+      "category_id": 3,
+      "bbox": [
+        340.0,
+        263.0,
+        64.0,
+        53.0
+      ],
+      "area": 3392.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img410:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 606,
+      "image_id": 413,
+      "category_id": 0,
+      "bbox": [
+        249.0,
+        411.0,
+        76.0,
+        93.0
+      ],
+      "area": 7068.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img413:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 657,
+      "image_id": 449,
+      "category_id": 3,
+      "bbox": [
+        249.0,
+        365.0,
+        107.0,
+        127.0
+      ],
+      "area": 13589.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img449:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 710,
+      "image_id": 486,
+      "category_id": 0,
+      "bbox": [
+        341.0,
+        265.0,
+        98.0,
+        83.0
+      ],
+      "area": 8134.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img486:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 727,
+      "image_id": 498,
+      "category_id": 3,
+      "bbox": [
+        193.0,
+        263.0,
+        250.0,
+        189.0
+      ],
+      "area": 47250.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img498:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 749,
+      "image_id": 516,
+      "category_id": 1,
+      "bbox": [
+        299.0,
+        277.0,
+        49.0,
+        47.0
+      ],
+      "area": 2303.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img516:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 750,
+      "image_id": 517,
+      "category_id": 0,
+      "bbox": [
+        100.0,
+        252.0,
+        54.0,
+        47.0
+      ],
+      "area": 2538.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img517:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 751,
+      "image_id": 517,
+      "category_id": 3,
+      "bbox": [
+        269.0,
+        310.0,
+        71.0,
+        61.0
+      ],
+      "area": 4331.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img517:1",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 766,
+      "image_id": 529,
+      "category_id": 3,
+      "bbox": [
+        286.0,
+        527.0,
+        72.0,
+        70.0
+      ],
+      "area": 5040.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img529:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 769,
+      "image_id": 532,
+      "category_id": 3,
+      "bbox": [
+        259.0,
+        205.0,
+        118.0,
+        150.0
+      ],
+      "area": 17700.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img532:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 770,
+      "image_id": 532,
+      "category_id": 1,
+      "bbox": [
+        446.0,
+        58.0,
+        76.0,
+        76.0
+      ],
+      "area": 5776.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img532:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 771,
+      "image_id": 533,
+      "category_id": 3,
+      "bbox": [
+        268.0,
+        373.0,
+        99.0,
+        96.0
+      ],
+      "area": 9504.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img533:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 821,
+      "image_id": 565,
+      "category_id": 10,
+      "bbox": [
+        244.0,
+        405.0,
+        78.0,
+        114.0
+      ],
+      "area": 8892.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img565:0",
+      "original_class": "Rhammatocerus_schistocercoides"
+    },
+    {
+      "id": 833,
+      "image_id": 575,
+      "category_id": 10,
+      "bbox": [
+        190.0,
+        383.0,
+        108.0,
+        101.0
+      ],
+      "area": 10908.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img575:0",
+      "original_class": "Rhammatocerus_schistocercoides"
+    },
+    {
+      "id": 884,
+      "image_id": 614,
+      "category_id": 10,
+      "bbox": [
+        212.0,
+        404.0,
+        115.0,
+        130.0
+      ],
+      "area": 14950.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img614:0",
+      "original_class": "Rhammatocerus_schistocercoides"
+    },
+    {
+      "id": 889,
+      "image_id": 618,
+      "category_id": 1,
+      "bbox": [
+        368.0,
+        24.0,
+        46.0,
+        50.0
+      ],
+      "area": 2300.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img618:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 890,
+      "image_id": 618,
+      "category_id": 0,
+      "bbox": [
+        287.0,
+        302.0,
+        48.0,
+        44.0
+      ],
+      "area": 2112.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img618:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 891,
+      "image_id": 618,
+      "category_id": 0,
+      "bbox": [
+        160.0,
+        334.0,
+        31.0,
+        31.0
+      ],
+      "area": 961.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img618:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 902,
+      "image_id": 625,
+      "category_id": 1,
+      "bbox": [
+        42.0,
+        690.0,
+        119.0,
+        110.0
+      ],
+      "area": 13090.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img625:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 903,
+      "image_id": 625,
+      "category_id": 0,
+      "bbox": [
+        358.0,
+        1.0,
+        169.0,
+        130.0
+      ],
+      "area": 21970.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img625:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 904,
+      "image_id": 626,
+      "category_id": 1,
+      "bbox": [
+        159.0,
+        97.0,
+        50.0,
+        59.0
+      ],
+      "area": 2950.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img626:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 905,
+      "image_id": 626,
+      "category_id": 6,
+      "bbox": [
+        299.0,
+        300.0,
+        44.0,
+        39.0
+      ],
+      "area": 1716.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img626:1",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 906,
+      "image_id": 627,
+      "category_id": 0,
+      "bbox": [
+        82.0,
+        187.0,
+        176.0,
+        159.0
+      ],
+      "area": 27984.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img627:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 907,
+      "image_id": 627,
+      "category_id": 0,
+      "bbox": [
+        400.0,
+        279.0,
+        127.0,
+        111.0
+      ],
+      "area": 14097.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img627:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 908,
+      "image_id": 627,
+      "category_id": 1,
+      "bbox": [
+        294.0,
+        219.0,
+        92.0,
+        103.0
+      ],
+      "area": 9476.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img627:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 912,
+      "image_id": 630,
+      "category_id": 0,
+      "bbox": [
+        306.0,
+        408.0,
+        35.0,
+        31.0
+      ],
+      "area": 1085.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img630:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 941,
+      "image_id": 647,
+      "category_id": 8,
+      "bbox": [
+        259.0,
+        367.0,
+        46.0,
+        58.0
+      ],
+      "area": 2668.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img647:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 942,
+      "image_id": 648,
+      "category_id": 6,
+      "bbox": [
+        304.0,
+        587.0,
+        52.0,
+        58.0
+      ],
+      "area": 3016.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img648:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 945,
+      "image_id": 651,
+      "category_id": 6,
+      "bbox": [
+        248.0,
+        608.0,
+        49.0,
+        51.0
+      ],
+      "area": 2499.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img651:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 958,
+      "image_id": 663,
+      "category_id": 8,
+      "bbox": [
+        261.0,
+        472.0,
+        57.0,
+        43.0
+      ],
+      "area": 2451.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img663:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 972,
+      "image_id": 671,
+      "category_id": 6,
+      "bbox": [
+        268.0,
+        336.0,
+        57.0,
+        48.0
+      ],
+      "area": 2736.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img671:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 991,
+      "image_id": 686,
+      "category_id": 6,
+      "bbox": [
+        269.0,
+        402.0,
+        41.0,
+        42.0
+      ],
+      "area": 1722.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img686:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 1002,
+      "image_id": 695,
+      "category_id": 5,
+      "bbox": [
+        252.0,
+        440.0,
+        74.0,
+        67.0
+      ],
+      "area": 4958.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img695:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 1003,
+      "image_id": 695,
+      "category_id": 1,
+      "bbox": [
+        496.0,
+        525.0,
+        48.0,
+        50.0
+      ],
+      "area": 2400.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img695:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1042,
+      "image_id": 724,
+      "category_id": 2,
+      "bbox": [
+        267.0,
+        341.0,
+        53.0,
+        57.0
+      ],
+      "area": 3021.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img724:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1046,
+      "image_id": 728,
+      "category_id": 2,
+      "bbox": [
+        213.0,
+        341.0,
+        145.0,
+        105.0
+      ],
+      "area": 15225.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img728:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1057,
+      "image_id": 736,
+      "category_id": 2,
+      "bbox": [
+        248.0,
+        270.0,
+        82.0,
+        104.0
+      ],
+      "area": 8528.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img736:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1058,
+      "image_id": 737,
+      "category_id": 2,
+      "bbox": [
+        213.0,
+        337.0,
+        140.0,
+        169.0
+      ],
+      "area": 23660.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img737:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1068,
+      "image_id": 747,
+      "category_id": 2,
+      "bbox": [
+        257.0,
+        285.0,
+        86.0,
+        60.0
+      ],
+      "area": 5160.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img747:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1072,
+      "image_id": 750,
+      "category_id": 2,
+      "bbox": [
+        226.0,
+        285.0,
+        112.0,
+        93.0
+      ],
+      "area": 10416.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img750:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1101,
+      "image_id": 773,
+      "category_id": 8,
+      "bbox": [
+        254.0,
+        333.0,
+        73.0,
+        87.0
+      ],
+      "area": 6351.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img773:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 1120,
+      "image_id": 790,
+      "category_id": 2,
+      "bbox": [
+        203.0,
+        275.0,
+        75.0,
+        73.0
+      ],
+      "area": 5475.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img790:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1123,
+      "image_id": 793,
+      "category_id": 8,
+      "bbox": [
+        297.0,
+        289.0,
+        128.0,
+        168.0
+      ],
+      "area": 21504.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img793:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 1137,
+      "image_id": 805,
+      "category_id": 4,
+      "bbox": [
+        230.0,
+        307.0,
+        153.0,
+        163.0
+      ],
+      "area": 24939.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img805:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 1155,
+      "image_id": 821,
+      "category_id": 4,
+      "bbox": [
+        313.0,
+        216.0,
+        152.0,
+        178.0
+      ],
+      "area": 27056.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img821:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 1157,
+      "image_id": 823,
+      "category_id": 8,
+      "bbox": [
+        171.0,
+        317.0,
+        78.0,
+        97.0
+      ],
+      "area": 7566.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img823:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 1159,
+      "image_id": 825,
+      "category_id": 2,
+      "bbox": [
+        218.0,
+        316.0,
+        118.0,
+        109.0
+      ],
+      "area": 12862.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img825:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1168,
+      "image_id": 832,
+      "category_id": 1,
+      "bbox": [
+        254.0,
+        271.0,
+        41.0,
+        34.0
+      ],
+      "area": 1394.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1169,
+      "image_id": 832,
+      "category_id": 1,
+      "bbox": [
+        479.0,
+        264.0,
+        37.0,
+        39.0
+      ],
+      "area": 1443.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1170,
+      "image_id": 832,
+      "category_id": 1,
+      "bbox": [
+        313.0,
+        390.0,
+        48.0,
+        41.0
+      ],
+      "area": 1968.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1171,
+      "image_id": 832,
+      "category_id": 1,
+      "bbox": [
+        291.0,
+        289.0,
+        39.0,
+        39.0
+      ],
+      "area": 1521.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:3",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1172,
+      "image_id": 832,
+      "category_id": 0,
+      "bbox": [
+        299.0,
+        140.0,
+        59.0,
+        70.0
+      ],
+      "area": 4130.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:4",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1173,
+      "image_id": 832,
+      "category_id": 0,
+      "bbox": [
+        303.0,
+        327.0,
+        51.0,
+        41.0
+      ],
+      "area": 2091.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:5",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1174,
+      "image_id": 832,
+      "category_id": 1,
+      "bbox": [
+        595.0,
+        292.0,
+        43.0,
+        38.0
+      ],
+      "area": 1634.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img832:6",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1192,
+      "image_id": 843,
+      "category_id": 4,
+      "bbox": [
+        215.0,
+        336.0,
+        92.0,
+        121.0
+      ],
+      "area": 11132.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img843:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 1193,
+      "image_id": 843,
+      "category_id": 0,
+      "bbox": [
+        541.0,
+        255.0,
+        31.0,
+        24.0
+      ],
+      "area": 744.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img843:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1203,
+      "image_id": 853,
+      "category_id": 0,
+      "bbox": [
+        177.0,
+        261.0,
+        150.0,
+        137.0
+      ],
+      "area": 20550.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img853:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1204,
+      "image_id": 854,
+      "category_id": 0,
+      "bbox": [
+        247.0,
+        511.0,
+        38.0,
+        37.0
+      ],
+      "area": 1406.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img854:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1205,
+      "image_id": 855,
+      "category_id": 4,
+      "bbox": [
+        271.0,
+        370.0,
+        62.0,
+        66.0
+      ],
+      "area": 4092.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img855:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 1253,
+      "image_id": 889,
+      "category_id": 0,
+      "bbox": [
+        245.0,
+        120.0,
+        38.0,
+        43.0
+      ],
+      "area": 1634.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img889:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1254,
+      "image_id": 889,
+      "category_id": 0,
+      "bbox": [
+        87.0,
+        342.0,
+        36.0,
+        31.0
+      ],
+      "area": 1116.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img889:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1255,
+      "image_id": 889,
+      "category_id": 0,
+      "bbox": [
+        310.0,
+        670.0,
+        41.0,
+        35.0
+      ],
+      "area": 1435.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img889:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1256,
+      "image_id": 889,
+      "category_id": 7,
+      "bbox": [
+        268.0,
+        475.0,
+        113.0,
+        60.0
+      ],
+      "area": 6780.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img889:3",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 1274,
+      "image_id": 905,
+      "category_id": 5,
+      "bbox": [
+        159.0,
+        209.0,
+        95.0,
+        98.0
+      ],
+      "area": 9310.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img905:0",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 1278,
+      "image_id": 908,
+      "category_id": 0,
+      "bbox": [
+        275.0,
+        178.0,
+        177.0,
+        168.0
+      ],
+      "area": 29736.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img908:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1279,
+      "image_id": 908,
+      "category_id": 1,
+      "bbox": [
+        116.0,
+        325.0,
+        71.0,
+        75.0
+      ],
+      "area": 5325.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img908:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1280,
+      "image_id": 909,
+      "category_id": 0,
+      "bbox": [
+        246.0,
+        364.0,
+        61.0,
+        65.0
+      ],
+      "area": 3965.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img909:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1320,
+      "image_id": 939,
+      "category_id": 0,
+      "bbox": [
+        270.0,
+        362.0,
+        54.0,
+        57.0
+      ],
+      "area": 3078.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img939:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1321,
+      "image_id": 939,
+      "category_id": 1,
+      "bbox": [
+        330.0,
+        553.0,
+        44.0,
+        43.0
+      ],
+      "area": 1892.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img939:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1322,
+      "image_id": 939,
+      "category_id": 1,
+      "bbox": [
+        495.0,
+        431.0,
+        46.0,
+        44.0
+      ],
+      "area": 2024.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img939:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1362,
+      "image_id": 963,
+      "category_id": 0,
+      "bbox": [
+        124.0,
+        270.0,
+        47.0,
+        47.0
+      ],
+      "area": 2209.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img963:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1368,
+      "image_id": 967,
+      "category_id": 1,
+      "bbox": [
+        291.0,
+        374.0,
+        36.0,
+        39.0
+      ],
+      "area": 1404.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img967:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1369,
+      "image_id": 967,
+      "category_id": 1,
+      "bbox": [
+        497.0,
+        543.0,
+        44.0,
+        40.0
+      ],
+      "area": 1760.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img967:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1370,
+      "image_id": 967,
+      "category_id": 1,
+      "bbox": [
+        488.0,
+        491.0,
+        40.0,
+        37.0
+      ],
+      "area": 1480.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img967:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1400,
+      "image_id": 990,
+      "category_id": 1,
+      "bbox": [
+        280.0,
+        410.0,
+        44.0,
+        42.0
+      ],
+      "area": 1848.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img990:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1401,
+      "image_id": 990,
+      "category_id": 0,
+      "bbox": [
+        285.0,
+        715.0,
+        29.0,
+        24.0
+      ],
+      "area": 696.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img990:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1404,
+      "image_id": 992,
+      "category_id": 0,
+      "bbox": [
+        241.0,
+        298.0,
+        59.0,
+        51.0
+      ],
+      "area": 3009.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img992:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1418,
+      "image_id": 1002,
+      "category_id": 1,
+      "bbox": [
+        239.0,
+        410.0,
+        65.0,
+        57.0
+      ],
+      "area": 3705.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1002:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1419,
+      "image_id": 1002,
+      "category_id": 1,
+      "bbox": [
+        386.0,
+        29.0,
+        50.0,
+        60.0
+      ],
+      "area": 3000.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1002:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1422,
+      "image_id": 1005,
+      "category_id": 8,
+      "bbox": [
+        239.0,
+        357.0,
+        59.0,
+        63.0
+      ],
+      "area": 3717.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1005:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 1448,
+      "image_id": 1024,
+      "category_id": 7,
+      "bbox": [
+        311.0,
+        317.0,
+        101.0,
+        50.0
+      ],
+      "area": 5050.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1024:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 1455,
+      "image_id": 1027,
+      "category_id": 0,
+      "bbox": [
+        163.0,
+        313.0,
+        104.0,
+        91.0
+      ],
+      "area": 9464.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1027:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1456,
+      "image_id": 1028,
+      "category_id": 0,
+      "bbox": [
+        157.0,
+        447.0,
+        42.0,
+        40.0
+      ],
+      "area": 1680.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1028:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1457,
+      "image_id": 1028,
+      "category_id": 1,
+      "bbox": [
+        382.0,
+        319.0,
+        36.0,
+        36.0
+      ],
+      "area": 1296.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1028:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1465,
+      "image_id": 1031,
+      "category_id": 1,
+      "bbox": [
+        301.0,
+        773.0,
+        25.0,
+        23.0
+      ],
+      "area": 575.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1031:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1466,
+      "image_id": 1031,
+      "category_id": 1,
+      "bbox": [
+        346.0,
+        399.0,
+        32.0,
+        34.0
+      ],
+      "area": 1088.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1031:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1467,
+      "image_id": 1031,
+      "category_id": 1,
+      "bbox": [
+        249.0,
+        477.0,
+        27.0,
+        24.0
+      ],
+      "area": 648.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1031:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1491,
+      "image_id": 1049,
+      "category_id": 7,
+      "bbox": [
+        170.0,
+        306.0,
+        160.0,
+        107.0
+      ],
+      "area": 17120.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1049:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 1493,
+      "image_id": 1051,
+      "category_id": 1,
+      "bbox": [
+        288.0,
+        320.0,
+        75.0,
+        66.0
+      ],
+      "area": 4950.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1051:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1496,
+      "image_id": 1054,
+      "category_id": 6,
+      "bbox": [
+        363.0,
+        347.0,
+        54.0,
+        50.0
+      ],
+      "area": 2700.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1054:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 1497,
+      "image_id": 1055,
+      "category_id": 1,
+      "bbox": [
+        263.0,
+        329.0,
+        56.0,
+        52.0
+      ],
+      "area": 2912.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1055:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1500,
+      "image_id": 1058,
+      "category_id": 9,
+      "bbox": [
+        319.0,
+        196.0,
+        114.0,
+        144.0
+      ],
+      "area": 16416.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1058:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 1508,
+      "image_id": 1061,
+      "category_id": 1,
+      "bbox": [
+        194.0,
+        235.0,
+        32.0,
+        29.0
+      ],
+      "area": 928.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1061:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1509,
+      "image_id": 1061,
+      "category_id": 1,
+      "bbox": [
+        275.0,
+        378.0,
+        31.0,
+        33.0
+      ],
+      "area": 1023.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1061:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1514,
+      "image_id": 1066,
+      "category_id": 1,
+      "bbox": [
+        395.0,
+        329.0,
+        37.0,
+        41.0
+      ],
+      "area": 1517.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1066:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1515,
+      "image_id": 1066,
+      "category_id": 1,
+      "bbox": [
+        539.0,
+        228.0,
+        28.0,
+        30.0
+      ],
+      "area": 840.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1066:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1529,
+      "image_id": 1077,
+      "category_id": 0,
+      "bbox": [
+        267.0,
+        383.0,
+        41.0,
+        42.0
+      ],
+      "area": 1722.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1077:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1539,
+      "image_id": 1086,
+      "category_id": 0,
+      "bbox": [
+        451.0,
+        244.0,
+        63.0,
+        76.0
+      ],
+      "area": 4788.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1086:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1540,
+      "image_id": 1086,
+      "category_id": 0,
+      "bbox": [
+        293.0,
+        265.0,
+        36.0,
+        37.0
+      ],
+      "area": 1332.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1086:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1543,
+      "image_id": 1088,
+      "category_id": 1,
+      "bbox": [
+        285.0,
+        398.0,
+        65.0,
+        74.0
+      ],
+      "area": 4810.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1088:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1544,
+      "image_id": 1088,
+      "category_id": 1,
+      "bbox": [
+        351.0,
+        594.0,
+        45.0,
+        61.0
+      ],
+      "area": 2745.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1088:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1565,
+      "image_id": 1100,
+      "category_id": 0,
+      "bbox": [
+        213.0,
+        220.0,
+        34.0,
+        32.0
+      ],
+      "area": 1088.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1100:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1566,
+      "image_id": 1100,
+      "category_id": 7,
+      "bbox": [
+        242.0,
+        451.0,
+        76.0,
+        95.0
+      ],
+      "area": 7220.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1100:1",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 1575,
+      "image_id": 1105,
+      "category_id": 1,
+      "bbox": [
+        255.0,
+        248.0,
+        39.0,
+        38.0
+      ],
+      "area": 1482.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1105:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1576,
+      "image_id": 1105,
+      "category_id": 1,
+      "bbox": [
+        225.0,
+        141.0,
+        39.0,
+        37.0
+      ],
+      "area": 1443.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1105:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1577,
+      "image_id": 1105,
+      "category_id": 1,
+      "bbox": [
+        129.0,
+        444.0,
+        33.0,
+        24.0
+      ],
+      "area": 792.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1105:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1589,
+      "image_id": 1114,
+      "category_id": 0,
+      "bbox": [
+        337.0,
+        374.0,
+        42.0,
+        49.0
+      ],
+      "area": 2058.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1114:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1590,
+      "image_id": 1114,
+      "category_id": 0,
+      "bbox": [
+        500.0,
+        454.0,
+        40.0,
+        35.0
+      ],
+      "area": 1400.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1114:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1620,
+      "image_id": 1130,
+      "category_id": 0,
+      "bbox": [
+        710.0,
+        24.0,
+        35.0,
+        29.0
+      ],
+      "area": 1015.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1130:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1621,
+      "image_id": 1130,
+      "category_id": 0,
+      "bbox": [
+        131.0,
+        342.0,
+        31.0,
+        32.0
+      ],
+      "area": 992.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1130:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1656,
+      "image_id": 1155,
+      "category_id": 3,
+      "bbox": [
+        200.0,
+        436.0,
+        48.0,
+        46.0
+      ],
+      "area": 2208.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1155:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 1667,
+      "image_id": 1163,
+      "category_id": 0,
+      "bbox": [
+        271.0,
+        420.0,
+        59.0,
+        62.0
+      ],
+      "area": 3658.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1163:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1669,
+      "image_id": 1165,
+      "category_id": 4,
+      "bbox": [
+        225.0,
+        402.0,
+        63.0,
+        59.0
+      ],
+      "area": 3717.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1165:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 1698,
+      "image_id": 1186,
+      "category_id": 1,
+      "bbox": [
+        279.0,
+        341.0,
+        45.0,
+        40.0
+      ],
+      "area": 1800.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1186:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1731,
+      "image_id": 1207,
+      "category_id": 0,
+      "bbox": [
+        217.0,
+        342.0,
+        41.0,
+        36.0
+      ],
+      "area": 1476.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1207:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1801,
+      "image_id": 1256,
+      "category_id": 1,
+      "bbox": [
+        251.0,
+        307.0,
+        52.0,
+        44.0
+      ],
+      "area": 2288.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1256:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1807,
+      "image_id": 1261,
+      "category_id": 0,
+      "bbox": [
+        60.0,
+        299.0,
+        30.0,
+        29.0
+      ],
+      "area": 870.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1261:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1808,
+      "image_id": 1261,
+      "category_id": 1,
+      "bbox": [
+        208.0,
+        342.0,
+        50.0,
+        46.0
+      ],
+      "area": 2300.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1261:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1810,
+      "image_id": 1263,
+      "category_id": 0,
+      "bbox": [
+        263.0,
+        453.0,
+        83.0,
+        90.0
+      ],
+      "area": 7470.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1263:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1813,
+      "image_id": 1265,
+      "category_id": 1,
+      "bbox": [
+        280.0,
+        326.0,
+        39.0,
+        38.0
+      ],
+      "area": 1482.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1265:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1814,
+      "image_id": 1266,
+      "category_id": 1,
+      "bbox": [
+        246.0,
+        375.0,
+        48.0,
+        44.0
+      ],
+      "area": 2112.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1266:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1815,
+      "image_id": 1266,
+      "category_id": 3,
+      "bbox": [
+        139.0,
+        65.0,
+        59.0,
+        78.0
+      ],
+      "area": 4602.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1266:1",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 1841,
+      "image_id": 1281,
+      "category_id": 0,
+      "bbox": [
+        266.0,
+        151.0,
+        42.0,
+        49.0
+      ],
+      "area": 2058.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1281:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1850,
+      "image_id": 1287,
+      "category_id": 1,
+      "bbox": [
+        299.0,
+        477.0,
+        41.0,
+        30.0
+      ],
+      "area": 1230.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1287:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1851,
+      "image_id": 1287,
+      "category_id": 1,
+      "bbox": [
+        350.0,
+        423.0,
+        44.0,
+        31.0
+      ],
+      "area": 1364.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1287:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1860,
+      "image_id": 1294,
+      "category_id": 0,
+      "bbox": [
+        267.0,
+        300.0,
+        46.0,
+        40.0
+      ],
+      "area": 1840.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1294:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1861,
+      "image_id": 1295,
+      "category_id": 0,
+      "bbox": [
+        303.0,
+        375.0,
+        54.0,
+        68.0
+      ],
+      "area": 3672.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1295:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1943,
+      "image_id": 1339,
+      "category_id": 1,
+      "bbox": [
+        120.0,
+        610.0,
+        31.0,
+        27.0
+      ],
+      "area": 837.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1339:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1944,
+      "image_id": 1339,
+      "category_id": 1,
+      "bbox": [
+        283.0,
+        405.0,
+        40.0,
+        41.0
+      ],
+      "area": 1640.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1339:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 1945,
+      "image_id": 1339,
+      "category_id": 5,
+      "bbox": [
+        123.0,
+        363.0,
+        71.0,
+        55.0
+      ],
+      "area": 3905.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1339:2",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 1946,
+      "image_id": 1340,
+      "category_id": 2,
+      "bbox": [
+        265.0,
+        451.0,
+        30.0,
+        37.0
+      ],
+      "area": 1110.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1340:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1968,
+      "image_id": 1353,
+      "category_id": 2,
+      "bbox": [
+        192.0,
+        74.0,
+        111.0,
+        131.0
+      ],
+      "area": 14541.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1353:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 1984,
+      "image_id": 1364,
+      "category_id": 0,
+      "bbox": [
+        280.0,
+        442.0,
+        63.0,
+        55.0
+      ],
+      "area": 3465.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1364:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1996,
+      "image_id": 1371,
+      "category_id": 0,
+      "bbox": [
+        271.0,
+        374.0,
+        49.0,
+        47.0
+      ],
+      "area": 2303.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1371:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 1997,
+      "image_id": 1372,
+      "category_id": 0,
+      "bbox": [
+        286.0,
+        134.0,
+        96.0,
+        90.0
+      ],
+      "area": 8640.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1372:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2010,
+      "image_id": 1380,
+      "category_id": 0,
+      "bbox": [
+        119.0,
+        611.0,
+        83.0,
+        81.0
+      ],
+      "area": 6723.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1380:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2011,
+      "image_id": 1380,
+      "category_id": 11,
+      "bbox": [
+        372.0,
+        264.0,
+        42.0,
+        46.0
+      ],
+      "area": 1932.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1380:1",
+      "original_class": "Nezara_viridula_ninfa"
+    },
+    {
+      "id": 2025,
+      "image_id": 1386,
+      "category_id": 1,
+      "bbox": [
+        347.0,
+        228.0,
+        24.0,
+        23.0
+      ],
+      "area": 552.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1386:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2026,
+      "image_id": 1386,
+      "category_id": 1,
+      "bbox": [
+        302.0,
+        593.0,
+        29.0,
+        30.0
+      ],
+      "area": 870.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1386:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2027,
+      "image_id": 1386,
+      "category_id": 0,
+      "bbox": [
+        202.0,
+        512.0,
+        44.0,
+        47.0
+      ],
+      "area": 2068.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1386:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2033,
+      "image_id": 1390,
+      "category_id": 4,
+      "bbox": [
+        126.0,
+        310.0,
+        44.0,
+        36.0
+      ],
+      "area": 1584.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1390:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2034,
+      "image_id": 1390,
+      "category_id": 0,
+      "bbox": [
+        414.0,
+        381.0,
+        32.0,
+        31.0
+      ],
+      "area": 992.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1390:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2035,
+      "image_id": 1390,
+      "category_id": 0,
+      "bbox": [
+        229.0,
+        511.0,
+        34.0,
+        31.0
+      ],
+      "area": 1054.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1390:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2036,
+      "image_id": 1390,
+      "category_id": 0,
+      "bbox": [
+        155.0,
+        484.0,
+        36.0,
+        25.0
+      ],
+      "area": 900.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1390:3",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2037,
+      "image_id": 1390,
+      "category_id": 1,
+      "bbox": [
+        541.0,
+        530.0,
+        17.0,
+        20.0
+      ],
+      "area": 340.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1390:4",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2038,
+      "image_id": 1391,
+      "category_id": 1,
+      "bbox": [
+        249.0,
+        420.0,
+        53.0,
+        59.0
+      ],
+      "area": 3127.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1391:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2071,
+      "image_id": 1412,
+      "category_id": 0,
+      "bbox": [
+        257.0,
+        405.0,
+        75.0,
+        82.0
+      ],
+      "area": 6150.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1412:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2084,
+      "image_id": 1422,
+      "category_id": 0,
+      "bbox": [
+        251.0,
+        259.0,
+        77.0,
+        73.0
+      ],
+      "area": 5621.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1422:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2105,
+      "image_id": 1432,
+      "category_id": 4,
+      "bbox": [
+        352.0,
+        298.0,
+        46.0,
+        50.0
+      ],
+      "area": 2300.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1432:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2176,
+      "image_id": 1470,
+      "category_id": 1,
+      "bbox": [
+        201.0,
+        384.0,
+        37.0,
+        30.0
+      ],
+      "area": 1110.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1470:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2177,
+      "image_id": 1470,
+      "category_id": 1,
+      "bbox": [
+        286.0,
+        234.0,
+        41.0,
+        29.0
+      ],
+      "area": 1189.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1470:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2178,
+      "image_id": 1470,
+      "category_id": 0,
+      "bbox": [
+        210.0,
+        459.0,
+        38.0,
+        39.0
+      ],
+      "area": 1482.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1470:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2179,
+      "image_id": 1470,
+      "category_id": 1,
+      "bbox": [
+        1.0,
+        570.0,
+        24.0,
+        49.0
+      ],
+      "area": 1176.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1470:3",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2180,
+      "image_id": 1471,
+      "category_id": 0,
+      "bbox": [
+        257.0,
+        228.0,
+        108.0,
+        100.0
+      ],
+      "area": 10800.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1471:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2182,
+      "image_id": 1473,
+      "category_id": 3,
+      "bbox": [
+        242.0,
+        242.0,
+        116.0,
+        145.0
+      ],
+      "area": 16820.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1473:0",
+      "original_class": "Spodoptera_albula"
+    },
+    {
+      "id": 2183,
+      "image_id": 1473,
+      "category_id": 1,
+      "bbox": [
+        76.0,
+        716.0,
+        66.0,
+        81.0
+      ],
+      "area": 5346.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1473:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2188,
+      "image_id": 1478,
+      "category_id": 0,
+      "bbox": [
+        104.0,
+        416.0,
+        111.0,
+        95.0
+      ],
+      "area": 10545.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1478:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2189,
+      "image_id": 1478,
+      "category_id": 0,
+      "bbox": [
+        407.0,
+        278.0,
+        77.0,
+        61.0
+      ],
+      "area": 4697.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1478:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2190,
+      "image_id": 1478,
+      "category_id": 1,
+      "bbox": [
+        478.0,
+        604.0,
+        45.0,
+        48.0
+      ],
+      "area": 2160.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1478:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2191,
+      "image_id": 1478,
+      "category_id": 1,
+      "bbox": [
+        379.0,
+        770.0,
+        54.0,
+        30.0
+      ],
+      "area": 1620.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1478:3",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2205,
+      "image_id": 1485,
+      "category_id": 0,
+      "bbox": [
+        157.0,
+        234.0,
+        102.0,
+        103.0
+      ],
+      "area": 10506.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1485:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2206,
+      "image_id": 1486,
+      "category_id": 4,
+      "bbox": [
+        243.0,
+        298.0,
+        96.0,
+        75.0
+      ],
+      "area": 7200.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1486:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2207,
+      "image_id": 1487,
+      "category_id": 0,
+      "bbox": [
+        276.0,
+        217.0,
+        120.0,
+        93.0
+      ],
+      "area": 11160.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1487:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2225,
+      "image_id": 1502,
+      "category_id": 0,
+      "bbox": [
+        313.0,
+        404.0,
+        65.0,
+        66.0
+      ],
+      "area": 4290.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1502:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2228,
+      "image_id": 1505,
+      "category_id": 7,
+      "bbox": [
+        170.0,
+        474.0,
+        90.0,
+        84.0
+      ],
+      "area": 7560.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1505:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 2229,
+      "image_id": 1506,
+      "category_id": 4,
+      "bbox": [
+        32.0,
+        214.0,
+        63.0,
+        89.0
+      ],
+      "area": 5607.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1506:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2230,
+      "image_id": 1506,
+      "category_id": 1,
+      "bbox": [
+        387.0,
+        291.0,
+        61.0,
+        61.0
+      ],
+      "area": 3721.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1506:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2235,
+      "image_id": 1510,
+      "category_id": 1,
+      "bbox": [
+        283.0,
+        691.0,
+        41.0,
+        47.0
+      ],
+      "area": 1927.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1510:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2236,
+      "image_id": 1510,
+      "category_id": 0,
+      "bbox": [
+        322.0,
+        468.0,
+        70.0,
+        66.0
+      ],
+      "area": 4620.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1510:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2237,
+      "image_id": 1510,
+      "category_id": 0,
+      "bbox": [
+        254.0,
+        412.0,
+        72.0,
+        58.0
+      ],
+      "area": 4176.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1510:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2259,
+      "image_id": 1525,
+      "category_id": 1,
+      "bbox": [
+        209.0,
+        309.0,
+        62.0,
+        65.0
+      ],
+      "area": 4030.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1525:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2289,
+      "image_id": 1542,
+      "category_id": 1,
+      "bbox": [
+        223.0,
+        440.0,
+        34.0,
+        31.0
+      ],
+      "area": 1054.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1542:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2290,
+      "image_id": 1542,
+      "category_id": 1,
+      "bbox": [
+        244.0,
+        395.0,
+        32.0,
+        28.0
+      ],
+      "area": 896.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1542:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2291,
+      "image_id": 1542,
+      "category_id": 1,
+      "bbox": [
+        429.0,
+        286.0,
+        30.0,
+        32.0
+      ],
+      "area": 960.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1542:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2292,
+      "image_id": 1542,
+      "category_id": 0,
+      "bbox": [
+        74.0,
+        115.0,
+        23.0,
+        20.0
+      ],
+      "area": 460.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1542:3",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2293,
+      "image_id": 1542,
+      "category_id": 1,
+      "bbox": [
+        1.0,
+        203.0,
+        18.0,
+        20.0
+      ],
+      "area": 360.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1542:4",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2306,
+      "image_id": 1550,
+      "category_id": 2,
+      "bbox": [
+        226.0,
+        337.0,
+        92.0,
+        81.0
+      ],
+      "area": 7452.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1550:0",
+      "original_class": "Diabrotica_speciosa"
+    },
+    {
+      "id": 2307,
+      "image_id": 1551,
+      "category_id": 0,
+      "bbox": [
+        280.0,
+        267.0,
+        69.0,
+        64.0
+      ],
+      "area": 4416.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1551:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2308,
+      "image_id": 1551,
+      "category_id": 0,
+      "bbox": [
+        213.0,
+        515.0,
+        65.0,
+        54.0
+      ],
+      "area": 3510.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1551:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2310,
+      "image_id": 1553,
+      "category_id": 7,
+      "bbox": [
+        300.0,
+        302.0,
+        84.0,
+        123.0
+      ],
+      "area": 10332.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1553:0",
+      "original_class": "Anticarsia_gemmatalis"
+    },
+    {
+      "id": 2332,
+      "image_id": 1567,
+      "category_id": 1,
+      "bbox": [
+        242.0,
+        420.0,
+        52.0,
+        48.0
+      ],
+      "area": 2496.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1567:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2341,
+      "image_id": 1572,
+      "category_id": 6,
+      "bbox": [
+        258.0,
+        430.0,
+        44.0,
+        40.0
+      ],
+      "area": 1760.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1572:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 2380,
+      "image_id": 1588,
+      "category_id": 1,
+      "bbox": [
+        70.0,
+        227.0,
+        62.0,
+        62.0
+      ],
+      "area": 3844.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1588:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2381,
+      "image_id": 1588,
+      "category_id": 0,
+      "bbox": [
+        198.0,
+        347.0,
+        59.0,
+        55.0
+      ],
+      "area": 3245.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1588:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2401,
+      "image_id": 1600,
+      "category_id": 6,
+      "bbox": [
+        224.0,
+        424.0,
+        39.0,
+        34.0
+      ],
+      "area": 1326.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1600:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 2402,
+      "image_id": 1600,
+      "category_id": 0,
+      "bbox": [
+        502.0,
+        505.0,
+        57.0,
+        48.0
+      ],
+      "area": 2736.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1600:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2403,
+      "image_id": 1600,
+      "category_id": 0,
+      "bbox": [
+        458.0,
+        360.0,
+        31.0,
+        27.0
+      ],
+      "area": 837.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1600:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2454,
+      "image_id": 1617,
+      "category_id": 0,
+      "bbox": [
+        282.0,
+        158.0,
+        35.0,
+        36.0
+      ],
+      "area": 1260.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1617:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2455,
+      "image_id": 1617,
+      "category_id": 1,
+      "bbox": [
+        409.0,
+        46.0,
+        28.0,
+        28.0
+      ],
+      "area": 784.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1617:1",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2456,
+      "image_id": 1617,
+      "category_id": 5,
+      "bbox": [
+        398.0,
+        315.0,
+        52.0,
+        55.0
+      ],
+      "area": 2860.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1617:2",
+      "original_class": "Nezara_viridula_adulto"
+    },
+    {
+      "id": 2482,
+      "image_id": 1629,
+      "category_id": 1,
+      "bbox": [
+        214.0,
+        330.0,
+        71.0,
+        80.0
+      ],
+      "area": 5680.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1629:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2496,
+      "image_id": 1633,
+      "category_id": 4,
+      "bbox": [
+        246.0,
+        472.0,
+        59.0,
+        60.0
+      ],
+      "area": 3540.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1633:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2512,
+      "image_id": 1640,
+      "category_id": 8,
+      "bbox": [
+        222.0,
+        400.0,
+        66.0,
+        85.0
+      ],
+      "area": 5610.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1640:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 2526,
+      "image_id": 1645,
+      "category_id": 4,
+      "bbox": [
+        249.0,
+        401.0,
+        59.0,
+        66.0
+      ],
+      "area": 3894.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1645:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2540,
+      "image_id": 1649,
+      "category_id": 0,
+      "bbox": [
+        743.0,
+        307.0,
+        28.0,
+        33.0
+      ],
+      "area": 924.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1649:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2541,
+      "image_id": 1649,
+      "category_id": 0,
+      "bbox": [
+        349.0,
+        244.0,
+        49.0,
+        45.0
+      ],
+      "area": 2205.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1649:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2542,
+      "image_id": 1649,
+      "category_id": 0,
+      "bbox": [
+        398.0,
+        238.0,
+        23.0,
+        43.0
+      ],
+      "area": 989.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1649:2",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2543,
+      "image_id": 1649,
+      "category_id": 1,
+      "bbox": [
+        640.0,
+        554.0,
+        25.0,
+        27.0
+      ],
+      "area": 675.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1649:3",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2568,
+      "image_id": 1660,
+      "category_id": 0,
+      "bbox": [
+        305.0,
+        348.0,
+        52.0,
+        41.0
+      ],
+      "area": 2132.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1660:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2569,
+      "image_id": 1660,
+      "category_id": 0,
+      "bbox": [
+        306.0,
+        390.0,
+        56.0,
+        51.0
+      ],
+      "area": 2856.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1660:1",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2570,
+      "image_id": 1660,
+      "category_id": 1,
+      "bbox": [
+        244.0,
+        321.0,
+        29.0,
+        29.0
+      ],
+      "area": 841.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1660:2",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2608,
+      "image_id": 1686,
+      "category_id": 0,
+      "bbox": [
+        394.0,
+        250.0,
+        33.0,
+        47.0
+      ],
+      "area": 1551.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1686:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2611,
+      "image_id": 1689,
+      "category_id": 4,
+      "bbox": [
+        207.0,
+        478.0,
+        54.0,
+        55.0
+      ],
+      "area": 2970.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1689:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2628,
+      "image_id": 1702,
+      "category_id": 1,
+      "bbox": [
+        267.0,
+        429.0,
+        43.0,
+        48.0
+      ],
+      "area": 2064.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1702:0",
+      "original_class": "Euschistus_heros_ninfa"
+    },
+    {
+      "id": 2644,
+      "image_id": 1714,
+      "category_id": 4,
+      "bbox": [
+        195.0,
+        343.0,
+        66.0,
+        66.0
+      ],
+      "area": 4356.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1714:0",
+      "original_class": "Gastropoda"
+    },
+    {
+      "id": 2646,
+      "image_id": 1716,
+      "category_id": 8,
+      "bbox": [
+        248.0,
+        334.0,
+        56.0,
+        69.0
+      ],
+      "area": 3864.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1716:0",
+      "original_class": "Edessa_meditabunda"
+    },
+    {
+      "id": 2688,
+      "image_id": 1752,
+      "category_id": 9,
+      "bbox": [
+        251.0,
+        369.0,
+        62.0,
+        73.0
+      ],
+      "area": 4526.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1752:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 2691,
+      "image_id": 1755,
+      "category_id": 6,
+      "bbox": [
+        316.0,
+        346.0,
+        33.0,
+        32.0
+      ],
+      "area": 1056.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1755:0",
+      "original_class": "Coccinellidae"
+    },
+    {
+      "id": 2705,
+      "image_id": 1767,
+      "category_id": 9,
+      "bbox": [
+        237.0,
+        385.0,
+        98.0,
+        95.0
+      ],
+      "area": 9310.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1767:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 2710,
+      "image_id": 1771,
+      "category_id": 9,
+      "bbox": [
+        256.0,
+        442.0,
+        55.0,
+        63.0
+      ],
+      "area": 3465.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1771:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 2729,
+      "image_id": 1784,
+      "category_id": 9,
+      "bbox": [
+        276.0,
+        399.0,
+        44.0,
+        47.0
+      ],
+      "area": 2068.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1784:0",
+      "original_class": "Lagria_villosa"
+    },
+    {
+      "id": 2750,
+      "image_id": 1794,
+      "category_id": 0,
+      "bbox": [
+        373.0,
+        361.0,
+        104.0,
+        107.0
+      ],
+      "area": 11128.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1794:0",
+      "original_class": "Euschistus_heros_adulto"
+    },
+    {
+      "id": 2751,
+      "image_id": 1794,
+      "category_id": 0,
+      "bbox": [
+        351.0,
+        467.0,
+        93.0,
+        110.0
+      ],
+      "area": 10230.0,
+      "iscrowd": 0,
+      "original_annotation_id": "img1794:1",
+      "original_class": "Euschistus_heros_adulto"
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "Euschistus heros (adult)",
+      "supercategory": "organism"
+    },
+    {
+      "id": 1,
+      "name": "Euschistus heros (nymph)",
+      "supercategory": "organism"
+    },
+    {
+      "id": 2,
+      "name": "Diabrotica speciosa",
+      "supercategory": "organism"
+    },
+    {
+      "id": 3,
+      "name": "Spodoptera albula",
+      "supercategory": "organism"
+    },
+    {
+      "id": 4,
+      "name": "Gastropoda",
+      "supercategory": "organism"
+    },
+    {
+      "id": 5,
+      "name": "Nezara viridula (adult)",
+      "supercategory": "organism"
+    },
+    {
+      "id": 6,
+      "name": "Coccinellidae",
+      "supercategory": "organism"
+    },
+    {
+      "id": 7,
+      "name": "Anticarsia gemmatalis",
+      "supercategory": "organism"
+    },
+    {
+      "id": 8,
+      "name": "Edessa meditabunda",
+      "supercategory": "organism"
+    },
+    {
+      "id": 9,
+      "name": "Lagria villosa",
+      "supercategory": "organism"
+    },
+    {
+      "id": 10,
+      "name": "Rhammatocerus schistocercoides",
+      "supercategory": "organism"
+    },
+    {
+      "id": 11,
+      "name": "Nezara viridula (nymph)",
+      "supercategory": "organism"
+    }
+  ]
+}

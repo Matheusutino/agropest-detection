@@ -1,0 +1,6 @@
+nominal,effective,images,objects,classes,Agriotes spp.,A. grandis (A),Miridae,P. gossypiella (A),S. littoralis (A),T. urticae,T. tabaci,Aphididae,B. tabaci,E. insulana (A),H. armigera (A),Chrysopidae,Coccinellidae,Nabidae,A. grandis (L),P. gossypiella (L),S. littoralis (L),E. insulana (L),H. armigera (L)
+0.1,0.1003,29,29,19,1,2,1,1,2,2,1,2,2,2,2,2,2,1,1,1,1,1,2
+0.25,0.2491,72,72,19,3,5,4,2,5,5,4,5,5,5,4,5,4,3,1,2,3,2,5
+0.5,0.5017,145,145,19,9,9,8,4,9,10,8,9,9,10,8,9,8,9,2,3,8,4,9
+0.75,0.7509,217,217,19,13,14,13,6,14,14,12,13,14,14,12,15,12,13,3,4,13,5,13
+1.0,1.0,289,289,19,17,18,17,10,18,17,17,17,18,18,17,18,17,17,5,4,18,9,17

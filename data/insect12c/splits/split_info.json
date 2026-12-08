@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "n_images": 1800,
+  "targets": {
+    "train": 1260,
+    "val": 180,
+    "test": 360
+  },
+  "class_coverage_log": [],
+  "subset_log": [
+    "coverage seed: group 887 for Nezara viridula (nymph)",
+    "coverage seed: group 563 for Rhammatocerus schistocercoides",
+    "coverage seed: group 1706 for Lagria villosa",
+    "coverage seed: group 1656 for Edessa meditabunda",
+    "coverage seed: group 1088 for Diabrotica speciosa",
+    "coverage seed: group 571 for Anticarsia gemmatalis",
+    "coverage seed: group 601 for Coccinellidae",
+    "coverage seed: group 151 for Nezara viridula (adult)",
+    "coverage seed: group 1181 for Gastropoda",
+    "coverage seed: group 405 for Spodoptera albula",
+    "coverage seed: group 1333 for Euschistus heros (nymph)",
+    "coverage seed: group 638 for Euschistus heros (adult)"
+  ]
+}

@@ -1,0 +1,4 @@
+preprocessing,objects,min_side_lt4,min_side_lt8,min_side_lt16,pct_lt16,median_w,median_h,median_area_px2,median_relative_area
+letterbox (YOLO),414,0,0,0,0.0,267.8,244.8,66841.8,0.33946
+"square resize (D-FINE, RF-DETR)",414,0,0,0,0.0,286.1,309.9,88987.4,0.33946
+original resolution,414,0,0,0,0.0,459.5,430.0,199860.0,0.33946

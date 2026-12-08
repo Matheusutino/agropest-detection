@@ -1,0 +1,3578 @@
+{
+  "info": {
+    "description": "Wheat Coccinellid benchmark (dataset=wheat)"
+  },
+  "images": [
+    {
+      "id": 3,
+      "file_name": "WHT_Wheat_Coccin_0003.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0003",
+      "global_image_id": "WHT_Wheat_Coccin_0003"
+    },
+    {
+      "id": 22,
+      "file_name": "WHT_Wheat_Coccin_0024.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0024",
+      "global_image_id": "WHT_Wheat_Coccin_0024"
+    },
+    {
+      "id": 28,
+      "file_name": "WHT_Wheat_Coccin_0030.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0030",
+      "global_image_id": "WHT_Wheat_Coccin_0030"
+    },
+    {
+      "id": 34,
+      "file_name": "WHT_Wheat_Coccin_0036.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0036",
+      "global_image_id": "WHT_Wheat_Coccin_0036"
+    },
+    {
+      "id": 38,
+      "file_name": "WHT_Wheat_Coccin_0040.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0040",
+      "global_image_id": "WHT_Wheat_Coccin_0040"
+    },
+    {
+      "id": 44,
+      "file_name": "WHT_Wheat_Coccin_0046.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0046",
+      "global_image_id": "WHT_Wheat_Coccin_0046"
+    },
+    {
+      "id": 53,
+      "file_name": "WHT_Wheat_Coccin_0056.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0056",
+      "global_image_id": "WHT_Wheat_Coccin_0056"
+    },
+    {
+      "id": 57,
+      "file_name": "WHT_Wheat_Coccin_0060.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0060",
+      "global_image_id": "WHT_Wheat_Coccin_0060"
+    },
+    {
+      "id": 60,
+      "file_name": "WHT_Wheat_Coccin_0063.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0063",
+      "global_image_id": "WHT_Wheat_Coccin_0063"
+    },
+    {
+      "id": 121,
+      "file_name": "WHT_Wheat_Coccin_0126.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0126",
+      "global_image_id": "WHT_Wheat_Coccin_0126"
+    },
+    {
+      "id": 126,
+      "file_name": "WHT_Wheat_Coccin_0131.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0131",
+      "global_image_id": "WHT_Wheat_Coccin_0131"
+    },
+    {
+      "id": 138,
+      "file_name": "WHT_Wheat_Coccin_0143.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0143",
+      "global_image_id": "WHT_Wheat_Coccin_0143"
+    },
+    {
+      "id": 179,
+      "file_name": "WHT_Wheat_Coccin_0185.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0185",
+      "global_image_id": "WHT_Wheat_Coccin_0185"
+    },
+    {
+      "id": 190,
+      "file_name": "WHT_Wheat_Coccin_0197.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0197",
+      "global_image_id": "WHT_Wheat_Coccin_0197"
+    },
+    {
+      "id": 198,
+      "file_name": "WHT_Wheat_Coccin_0205.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0205",
+      "global_image_id": "WHT_Wheat_Coccin_0205"
+    },
+    {
+      "id": 204,
+      "file_name": "WHT_Wheat_Coccin_0211.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0211",
+      "global_image_id": "WHT_Wheat_Coccin_0211"
+    },
+    {
+      "id": 205,
+      "file_name": "WHT_Wheat_Coccin_0212.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0212",
+      "global_image_id": "WHT_Wheat_Coccin_0212"
+    },
+    {
+      "id": 223,
+      "file_name": "WHT_Wheat_Coccin_0230.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0230",
+      "global_image_id": "WHT_Wheat_Coccin_0230"
+    },
+    {
+      "id": 277,
+      "file_name": "WHT_Wheat_Coccin_0287.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0287",
+      "global_image_id": "WHT_Wheat_Coccin_0287"
+    },
+    {
+      "id": 278,
+      "file_name": "WHT_Wheat_Coccin_0288.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0288",
+      "global_image_id": "WHT_Wheat_Coccin_0288"
+    },
+    {
+      "id": 284,
+      "file_name": "WHT_Wheat_Coccin_0294.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0294",
+      "global_image_id": "WHT_Wheat_Coccin_0294"
+    },
+    {
+      "id": 303,
+      "file_name": "WHT_Wheat_Coccin_0314.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0314",
+      "global_image_id": "WHT_Wheat_Coccin_0314"
+    },
+    {
+      "id": 304,
+      "file_name": "WHT_Wheat_Coccin_0315.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0315",
+      "global_image_id": "WHT_Wheat_Coccin_0315"
+    },
+    {
+      "id": 317,
+      "file_name": "WHT_Wheat_Coccin_0329.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0329",
+      "global_image_id": "WHT_Wheat_Coccin_0329"
+    },
+    {
+      "id": 330,
+      "file_name": "WHT_Wheat_Coccin_0343.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0343",
+      "global_image_id": "WHT_Wheat_Coccin_0343"
+    },
+    {
+      "id": 336,
+      "file_name": "WHT_Wheat_Coccin_0349.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0349",
+      "global_image_id": "WHT_Wheat_Coccin_0349"
+    },
+    {
+      "id": 364,
+      "file_name": "WHT_Wheat_Coccin_0377.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0377",
+      "global_image_id": "WHT_Wheat_Coccin_0377"
+    },
+    {
+      "id": 391,
+      "file_name": "WHT_Wheat_Coccin_0404.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0404",
+      "global_image_id": "WHT_Wheat_Coccin_0404"
+    },
+    {
+      "id": 399,
+      "file_name": "WHT_Wheat_Coccin_0412.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0412",
+      "global_image_id": "WHT_Wheat_Coccin_0412"
+    },
+    {
+      "id": 431,
+      "file_name": "WHT_Wheat_Coccin_0444.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0444",
+      "global_image_id": "WHT_Wheat_Coccin_0444"
+    },
+    {
+      "id": 448,
+      "file_name": "WHT_Wheat_Coccin_0461.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0461",
+      "global_image_id": "WHT_Wheat_Coccin_0461"
+    },
+    {
+      "id": 465,
+      "file_name": "WHT_Wheat_Coccin_0478.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0478",
+      "global_image_id": "WHT_Wheat_Coccin_0478"
+    },
+    {
+      "id": 525,
+      "file_name": "WHT_Wheat_Coccin_0540.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0540",
+      "global_image_id": "WHT_Wheat_Coccin_0540"
+    },
+    {
+      "id": 531,
+      "file_name": "WHT_Wheat_Coccin_0546.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0546",
+      "global_image_id": "WHT_Wheat_Coccin_0546"
+    },
+    {
+      "id": 532,
+      "file_name": "WHT_Wheat_Coccin_0547.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0547",
+      "global_image_id": "WHT_Wheat_Coccin_0547"
+    },
+    {
+      "id": 535,
+      "file_name": "WHT_Wheat_Coccin_0550.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0550",
+      "global_image_id": "WHT_Wheat_Coccin_0550"
+    },
+    {
+      "id": 539,
+      "file_name": "WHT_Wheat_Coccin_0554.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0554",
+      "global_image_id": "WHT_Wheat_Coccin_0554"
+    },
+    {
+      "id": 547,
+      "file_name": "WHT_Wheat_Coccin_0562.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0562",
+      "global_image_id": "WHT_Wheat_Coccin_0562"
+    },
+    {
+      "id": 552,
+      "file_name": "WHT_Wheat_Coccin_0567.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0567",
+      "global_image_id": "WHT_Wheat_Coccin_0567"
+    },
+    {
+      "id": 553,
+      "file_name": "WHT_Wheat_Coccin_0568.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0568",
+      "global_image_id": "WHT_Wheat_Coccin_0568"
+    },
+    {
+      "id": 559,
+      "file_name": "WHT_Wheat_Coccin_0574.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0574",
+      "global_image_id": "WHT_Wheat_Coccin_0574"
+    },
+    {
+      "id": 611,
+      "file_name": "WHT_Wheat_Coccin_0629.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0629",
+      "global_image_id": "WHT_Wheat_Coccin_0629"
+    },
+    {
+      "id": 625,
+      "file_name": "WHT_Wheat_Coccin_0644.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0644",
+      "global_image_id": "WHT_Wheat_Coccin_0644"
+    },
+    {
+      "id": 631,
+      "file_name": "WHT_Wheat_Coccin_0650.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0650",
+      "global_image_id": "WHT_Wheat_Coccin_0650"
+    },
+    {
+      "id": 641,
+      "file_name": "WHT_Wheat_Coccin_0660.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0660",
+      "global_image_id": "WHT_Wheat_Coccin_0660"
+    },
+    {
+      "id": 645,
+      "file_name": "WHT_Wheat_Coccin_0664.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0664",
+      "global_image_id": "WHT_Wheat_Coccin_0664"
+    },
+    {
+      "id": 655,
+      "file_name": "WHT_Wheat_Coccin_0675.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0675",
+      "global_image_id": "WHT_Wheat_Coccin_0675"
+    },
+    {
+      "id": 680,
+      "file_name": "WHT_Wheat_Coccin_0702.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0702",
+      "global_image_id": "WHT_Wheat_Coccin_0702"
+    },
+    {
+      "id": 729,
+      "file_name": "WHT_Wheat_Coccin_0754.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0754",
+      "global_image_id": "WHT_Wheat_Coccin_0754"
+    },
+    {
+      "id": 730,
+      "file_name": "WHT_Wheat_Coccin_0755.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0755",
+      "global_image_id": "WHT_Wheat_Coccin_0755"
+    },
+    {
+      "id": 765,
+      "file_name": "WHT_Wheat_Coccin_0801.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0801",
+      "global_image_id": "WHT_Wheat_Coccin_0801"
+    },
+    {
+      "id": 773,
+      "file_name": "WHT_Wheat_Coccin_0811.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0811",
+      "global_image_id": "WHT_Wheat_Coccin_0811"
+    },
+    {
+      "id": 794,
+      "file_name": "WHT_Wheat_Coccin_0833.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0833",
+      "global_image_id": "WHT_Wheat_Coccin_0833"
+    },
+    {
+      "id": 806,
+      "file_name": "WHT_Wheat_Coccin_0848.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0848",
+      "global_image_id": "WHT_Wheat_Coccin_0848"
+    },
+    {
+      "id": 807,
+      "file_name": "WHT_Wheat_Coccin_0849.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0849",
+      "global_image_id": "WHT_Wheat_Coccin_0849"
+    },
+    {
+      "id": 832,
+      "file_name": "WHT_Wheat_Coccin_0875.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0875",
+      "global_image_id": "WHT_Wheat_Coccin_0875"
+    },
+    {
+      "id": 887,
+      "file_name": "WHT_Wheat_Coccin_0941.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0941",
+      "global_image_id": "WHT_Wheat_Coccin_0941"
+    },
+    {
+      "id": 906,
+      "file_name": "WHT_Wheat_Coccin_0962.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0962",
+      "global_image_id": "WHT_Wheat_Coccin_0962"
+    },
+    {
+      "id": 919,
+      "file_name": "WHT_Wheat_Coccin_0976.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_0976",
+      "global_image_id": "WHT_Wheat_Coccin_0976"
+    },
+    {
+      "id": 947,
+      "file_name": "WHT_Wheat_Coccin_1004.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1004",
+      "global_image_id": "WHT_Wheat_Coccin_1004"
+    },
+    {
+      "id": 950,
+      "file_name": "WHT_Wheat_Coccin_1007.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1007",
+      "global_image_id": "WHT_Wheat_Coccin_1007"
+    },
+    {
+      "id": 951,
+      "file_name": "WHT_Wheat_Coccin_1008.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1008",
+      "global_image_id": "WHT_Wheat_Coccin_1008"
+    },
+    {
+      "id": 987,
+      "file_name": "WHT_Wheat_Coccin_1045.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1045",
+      "global_image_id": "WHT_Wheat_Coccin_1045"
+    },
+    {
+      "id": 1006,
+      "file_name": "WHT_Wheat_Coccin_1064.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1064",
+      "global_image_id": "WHT_Wheat_Coccin_1064"
+    },
+    {
+      "id": 1014,
+      "file_name": "WHT_Wheat_Coccin_1072.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1072",
+      "global_image_id": "WHT_Wheat_Coccin_1072"
+    },
+    {
+      "id": 1040,
+      "file_name": "WHT_Wheat_Coccin_1107.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1107",
+      "global_image_id": "WHT_Wheat_Coccin_1107"
+    },
+    {
+      "id": 1041,
+      "file_name": "WHT_Wheat_Coccin_1108.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1108",
+      "global_image_id": "WHT_Wheat_Coccin_1108"
+    },
+    {
+      "id": 1072,
+      "file_name": "WHT_Wheat_Coccin_1140.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1140",
+      "global_image_id": "WHT_Wheat_Coccin_1140"
+    },
+    {
+      "id": 1080,
+      "file_name": "WHT_Wheat_Coccin_1148.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1148",
+      "global_image_id": "WHT_Wheat_Coccin_1148"
+    },
+    {
+      "id": 1081,
+      "file_name": "WHT_Wheat_Coccin_1149.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1149",
+      "global_image_id": "WHT_Wheat_Coccin_1149"
+    },
+    {
+      "id": 1088,
+      "file_name": "WHT_Wheat_Coccin_1156.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1156",
+      "global_image_id": "WHT_Wheat_Coccin_1156"
+    },
+    {
+      "id": 1123,
+      "file_name": "WHT_Wheat_Coccin_1193.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1193",
+      "global_image_id": "WHT_Wheat_Coccin_1193"
+    },
+    {
+      "id": 1153,
+      "file_name": "WHT_Wheat_Coccin_1223.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1223",
+      "global_image_id": "WHT_Wheat_Coccin_1223"
+    },
+    {
+      "id": 1184,
+      "file_name": "WHT_Wheat_Coccin_1256.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1256",
+      "global_image_id": "WHT_Wheat_Coccin_1256"
+    },
+    {
+      "id": 1198,
+      "file_name": "WHT_Wheat_Coccin_1280.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1280",
+      "global_image_id": "WHT_Wheat_Coccin_1280"
+    },
+    {
+      "id": 1204,
+      "file_name": "WHT_Wheat_Coccin_1287.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1287",
+      "global_image_id": "WHT_Wheat_Coccin_1287"
+    },
+    {
+      "id": 1209,
+      "file_name": "WHT_Wheat_Coccin_1292.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1292",
+      "global_image_id": "WHT_Wheat_Coccin_1292"
+    },
+    {
+      "id": 1212,
+      "file_name": "WHT_Wheat_Coccin_1295.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1295",
+      "global_image_id": "WHT_Wheat_Coccin_1295"
+    },
+    {
+      "id": 1255,
+      "file_name": "WHT_Wheat_Coccin_1339.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1339",
+      "global_image_id": "WHT_Wheat_Coccin_1339"
+    },
+    {
+      "id": 1256,
+      "file_name": "WHT_Wheat_Coccin_1340.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1340",
+      "global_image_id": "WHT_Wheat_Coccin_1340"
+    },
+    {
+      "id": 1277,
+      "file_name": "WHT_Wheat_Coccin_1361.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1361",
+      "global_image_id": "WHT_Wheat_Coccin_1361"
+    },
+    {
+      "id": 1327,
+      "file_name": "WHT_Wheat_Coccin_1415.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1415",
+      "global_image_id": "WHT_Wheat_Coccin_1415"
+    },
+    {
+      "id": 1331,
+      "file_name": "WHT_Wheat_Coccin_1419.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1419",
+      "global_image_id": "WHT_Wheat_Coccin_1419"
+    },
+    {
+      "id": 1339,
+      "file_name": "WHT_Wheat_Coccin_1428.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1428",
+      "global_image_id": "WHT_Wheat_Coccin_1428"
+    },
+    {
+      "id": 1348,
+      "file_name": "WHT_Wheat_Coccin_1446.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1446",
+      "global_image_id": "WHT_Wheat_Coccin_1446"
+    },
+    {
+      "id": 1355,
+      "file_name": "WHT_Wheat_Coccin_1453.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1453",
+      "global_image_id": "WHT_Wheat_Coccin_1453"
+    },
+    {
+      "id": 1398,
+      "file_name": "WHT_Wheat_Coccin_1496.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1496",
+      "global_image_id": "WHT_Wheat_Coccin_1496"
+    },
+    {
+      "id": 1420,
+      "file_name": "WHT_Wheat_Coccin_1518.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1518",
+      "global_image_id": "WHT_Wheat_Coccin_1518"
+    },
+    {
+      "id": 1439,
+      "file_name": "WHT_Wheat_Coccin_1537.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1537",
+      "global_image_id": "WHT_Wheat_Coccin_1537"
+    },
+    {
+      "id": 1458,
+      "file_name": "WHT_Wheat_Coccin_1557.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1557",
+      "global_image_id": "WHT_Wheat_Coccin_1557"
+    },
+    {
+      "id": 1462,
+      "file_name": "WHT_Wheat_Coccin_1561.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1561",
+      "global_image_id": "WHT_Wheat_Coccin_1561"
+    },
+    {
+      "id": 1463,
+      "file_name": "WHT_Wheat_Coccin_1562.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1562",
+      "global_image_id": "WHT_Wheat_Coccin_1562"
+    },
+    {
+      "id": 1464,
+      "file_name": "WHT_Wheat_Coccin_1563.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1563",
+      "global_image_id": "WHT_Wheat_Coccin_1563"
+    },
+    {
+      "id": 1486,
+      "file_name": "WHT_Wheat_Coccin_1585.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1585",
+      "global_image_id": "WHT_Wheat_Coccin_1585"
+    },
+    {
+      "id": 1497,
+      "file_name": "WHT_Wheat_Coccin_1596.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1596",
+      "global_image_id": "WHT_Wheat_Coccin_1596"
+    },
+    {
+      "id": 1518,
+      "file_name": "WHT_Wheat_Coccin_1617.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1617",
+      "global_image_id": "WHT_Wheat_Coccin_1617"
+    },
+    {
+      "id": 1559,
+      "file_name": "WHT_Wheat_Coccin_1660.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1660",
+      "global_image_id": "WHT_Wheat_Coccin_1660"
+    },
+    {
+      "id": 1561,
+      "file_name": "WHT_Wheat_Coccin_1662.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1662",
+      "global_image_id": "WHT_Wheat_Coccin_1662"
+    },
+    {
+      "id": 1569,
+      "file_name": "WHT_Wheat_Coccin_1670.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1670",
+      "global_image_id": "WHT_Wheat_Coccin_1670"
+    },
+    {
+      "id": 1575,
+      "file_name": "WHT_Wheat_Coccin_1677.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1677",
+      "global_image_id": "WHT_Wheat_Coccin_1677"
+    },
+    {
+      "id": 1578,
+      "file_name": "WHT_Wheat_Coccin_1680.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1680",
+      "global_image_id": "WHT_Wheat_Coccin_1680"
+    },
+    {
+      "id": 1600,
+      "file_name": "WHT_Wheat_Coccin_1702.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1702",
+      "global_image_id": "WHT_Wheat_Coccin_1702"
+    },
+    {
+      "id": 1610,
+      "file_name": "WHT_Wheat_Coccin_1712.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1712",
+      "global_image_id": "WHT_Wheat_Coccin_1712"
+    },
+    {
+      "id": 1611,
+      "file_name": "WHT_Wheat_Coccin_1713.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1713",
+      "global_image_id": "WHT_Wheat_Coccin_1713"
+    },
+    {
+      "id": 1625,
+      "file_name": "WHT_Wheat_Coccin_1727.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1727",
+      "global_image_id": "WHT_Wheat_Coccin_1727"
+    },
+    {
+      "id": 1633,
+      "file_name": "WHT_Wheat_Coccin_1735.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1735",
+      "global_image_id": "WHT_Wheat_Coccin_1735"
+    },
+    {
+      "id": 1642,
+      "file_name": "WHT_Wheat_Coccin_1744.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1744",
+      "global_image_id": "WHT_Wheat_Coccin_1744"
+    },
+    {
+      "id": 1652,
+      "file_name": "WHT_Wheat_Coccin_1754.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1754",
+      "global_image_id": "WHT_Wheat_Coccin_1754"
+    },
+    {
+      "id": 1661,
+      "file_name": "WHT_Wheat_Coccin_1763.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1763",
+      "global_image_id": "WHT_Wheat_Coccin_1763"
+    },
+    {
+      "id": 1692,
+      "file_name": "WHT_Wheat_Coccin_1794.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1794",
+      "global_image_id": "WHT_Wheat_Coccin_1794"
+    },
+    {
+      "id": 1719,
+      "file_name": "WHT_Wheat_Coccin_1821.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1821",
+      "global_image_id": "WHT_Wheat_Coccin_1821"
+    },
+    {
+      "id": 1721,
+      "file_name": "WHT_Wheat_Coccin_1823.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1823",
+      "global_image_id": "WHT_Wheat_Coccin_1823"
+    },
+    {
+      "id": 1729,
+      "file_name": "WHT_Wheat_Coccin_1831.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1831",
+      "global_image_id": "WHT_Wheat_Coccin_1831"
+    },
+    {
+      "id": 1731,
+      "file_name": "WHT_Wheat_Coccin_1833.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1833",
+      "global_image_id": "WHT_Wheat_Coccin_1833"
+    },
+    {
+      "id": 1743,
+      "file_name": "WHT_Wheat_Coccin_1845.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1845",
+      "global_image_id": "WHT_Wheat_Coccin_1845"
+    },
+    {
+      "id": 1756,
+      "file_name": "WHT_Wheat_Coccin_1859.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1859",
+      "global_image_id": "WHT_Wheat_Coccin_1859"
+    },
+    {
+      "id": 1779,
+      "file_name": "WHT_Wheat_Coccin_1883.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1883",
+      "global_image_id": "WHT_Wheat_Coccin_1883"
+    },
+    {
+      "id": 1786,
+      "file_name": "WHT_Wheat_Coccin_1890.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1890",
+      "global_image_id": "WHT_Wheat_Coccin_1890"
+    },
+    {
+      "id": 1790,
+      "file_name": "WHT_Wheat_Coccin_1894.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1894",
+      "global_image_id": "WHT_Wheat_Coccin_1894"
+    },
+    {
+      "id": 1802,
+      "file_name": "WHT_Wheat_Coccin_1906.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1906",
+      "global_image_id": "WHT_Wheat_Coccin_1906"
+    },
+    {
+      "id": 1809,
+      "file_name": "WHT_Wheat_Coccin_1913.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1913",
+      "global_image_id": "WHT_Wheat_Coccin_1913"
+    },
+    {
+      "id": 1816,
+      "file_name": "WHT_Wheat_Coccin_1922.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1922",
+      "global_image_id": "WHT_Wheat_Coccin_1922"
+    },
+    {
+      "id": 1817,
+      "file_name": "WHT_Wheat_Coccin_1923.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1923",
+      "global_image_id": "WHT_Wheat_Coccin_1923"
+    },
+    {
+      "id": 1828,
+      "file_name": "WHT_Wheat_Coccin_1934.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1934",
+      "global_image_id": "WHT_Wheat_Coccin_1934"
+    },
+    {
+      "id": 1840,
+      "file_name": "WHT_Wheat_Coccin_1946.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1946",
+      "global_image_id": "WHT_Wheat_Coccin_1946"
+    },
+    {
+      "id": 1841,
+      "file_name": "WHT_Wheat_Coccin_1947.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1947",
+      "global_image_id": "WHT_Wheat_Coccin_1947"
+    },
+    {
+      "id": 1849,
+      "file_name": "WHT_Wheat_Coccin_1955.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1955",
+      "global_image_id": "WHT_Wheat_Coccin_1955"
+    },
+    {
+      "id": 1885,
+      "file_name": "WHT_Wheat_Coccin_1992.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_1992",
+      "global_image_id": "WHT_Wheat_Coccin_1992"
+    },
+    {
+      "id": 1942,
+      "file_name": "WHT_Wheat_Coccin_2051.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2051",
+      "global_image_id": "WHT_Wheat_Coccin_2051"
+    },
+    {
+      "id": 1945,
+      "file_name": "WHT_Wheat_Coccin_2054.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2054",
+      "global_image_id": "WHT_Wheat_Coccin_2054"
+    },
+    {
+      "id": 1948,
+      "file_name": "WHT_Wheat_Coccin_2057.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2057",
+      "global_image_id": "WHT_Wheat_Coccin_2057"
+    },
+    {
+      "id": 1952,
+      "file_name": "WHT_Wheat_Coccin_2061.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2061",
+      "global_image_id": "WHT_Wheat_Coccin_2061"
+    },
+    {
+      "id": 1962,
+      "file_name": "WHT_Wheat_Coccin_2071.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2071",
+      "global_image_id": "WHT_Wheat_Coccin_2071"
+    },
+    {
+      "id": 1965,
+      "file_name": "WHT_Wheat_Coccin_2074.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2074",
+      "global_image_id": "WHT_Wheat_Coccin_2074"
+    },
+    {
+      "id": 1971,
+      "file_name": "WHT_Wheat_Coccin_2080.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2080",
+      "global_image_id": "WHT_Wheat_Coccin_2080"
+    },
+    {
+      "id": 1984,
+      "file_name": "WHT_Wheat_Coccin_2093.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2093",
+      "global_image_id": "WHT_Wheat_Coccin_2093"
+    },
+    {
+      "id": 1991,
+      "file_name": "WHT_Wheat_Coccin_2100.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2100",
+      "global_image_id": "WHT_Wheat_Coccin_2100"
+    },
+    {
+      "id": 2003,
+      "file_name": "WHT_Wheat_Coccin_2112.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2112",
+      "global_image_id": "WHT_Wheat_Coccin_2112"
+    },
+    {
+      "id": 2007,
+      "file_name": "WHT_Wheat_Coccin_2116.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2116",
+      "global_image_id": "WHT_Wheat_Coccin_2116"
+    },
+    {
+      "id": 2008,
+      "file_name": "WHT_Wheat_Coccin_2117.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2117",
+      "global_image_id": "WHT_Wheat_Coccin_2117"
+    },
+    {
+      "id": 2055,
+      "file_name": "WHT_Wheat_Coccin_2167.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2167",
+      "global_image_id": "WHT_Wheat_Coccin_2167"
+    },
+    {
+      "id": 2064,
+      "file_name": "WHT_Wheat_Coccin_2176.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2176",
+      "global_image_id": "WHT_Wheat_Coccin_2176"
+    },
+    {
+      "id": 2068,
+      "file_name": "WHT_Wheat_Coccin_2180.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2180",
+      "global_image_id": "WHT_Wheat_Coccin_2180"
+    },
+    {
+      "id": 2071,
+      "file_name": "WHT_Wheat_Coccin_2183.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2183",
+      "global_image_id": "WHT_Wheat_Coccin_2183"
+    },
+    {
+      "id": 2090,
+      "file_name": "WHT_Wheat_Coccin_2202.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2202",
+      "global_image_id": "WHT_Wheat_Coccin_2202"
+    },
+    {
+      "id": 2098,
+      "file_name": "WHT_Wheat_Coccin_2211.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2211",
+      "global_image_id": "WHT_Wheat_Coccin_2211"
+    },
+    {
+      "id": 2101,
+      "file_name": "WHT_Wheat_Coccin_2214.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2214",
+      "global_image_id": "WHT_Wheat_Coccin_2214"
+    },
+    {
+      "id": 2110,
+      "file_name": "WHT_Wheat_Coccin_2223.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2223",
+      "global_image_id": "WHT_Wheat_Coccin_2223"
+    },
+    {
+      "id": 2128,
+      "file_name": "WHT_Wheat_Coccin_2241.jpg",
+      "width": 640,
+      "height": 640,
+      "original_image_id": "Wheat_Coccin_2241",
+      "global_image_id": "WHT_Wheat_Coccin_2241"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 0,
+      "bbox": [
+        282.75,
+        258.25,
+        38.5,
+        27.5
+      ],
+      "area": 1058.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0003:0",
+      "original_class": "0"
+    },
+    {
+      "id": 22,
+      "image_id": 22,
+      "category_id": 0,
+      "bbox": [
+        322.25,
+        303.25,
+        45.5,
+        41.5
+      ],
+      "area": 1888.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0024:0",
+      "original_class": "0"
+    },
+    {
+      "id": 28,
+      "image_id": 28,
+      "category_id": 0,
+      "bbox": [
+        272.0,
+        373.25,
+        49.0,
+        33.5
+      ],
+      "area": 1641.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0030:0",
+      "original_class": "0"
+    },
+    {
+      "id": 34,
+      "image_id": 34,
+      "category_id": 0,
+      "bbox": [
+        411.0,
+        224.75,
+        75.0,
+        77.5
+      ],
+      "area": 5812.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0036:0",
+      "original_class": "0"
+    },
+    {
+      "id": 38,
+      "image_id": 38,
+      "category_id": 0,
+      "bbox": [
+        308.25,
+        270.25,
+        48.5,
+        39.5
+      ],
+      "area": 1915.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0040:0",
+      "original_class": "0"
+    },
+    {
+      "id": 43,
+      "image_id": 44,
+      "category_id": 0,
+      "bbox": [
+        232.75,
+        348.0,
+        74.5,
+        41.0
+      ],
+      "area": 3054.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0046:0",
+      "original_class": "0"
+    },
+    {
+      "id": 52,
+      "image_id": 53,
+      "category_id": 0,
+      "bbox": [
+        309.0,
+        294.5,
+        49.0,
+        46.0
+      ],
+      "area": 2254.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0056:0",
+      "original_class": "0"
+    },
+    {
+      "id": 55,
+      "image_id": 57,
+      "category_id": 0,
+      "bbox": [
+        285.75,
+        396.5,
+        73.5,
+        60.0
+      ],
+      "area": 4410.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0060:0",
+      "original_class": "0"
+    },
+    {
+      "id": 58,
+      "image_id": 60,
+      "category_id": 0,
+      "bbox": [
+        237.25,
+        234.25,
+        42.5,
+        33.5
+      ],
+      "area": 1423.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0063:0",
+      "original_class": "0"
+    },
+    {
+      "id": 117,
+      "image_id": 121,
+      "category_id": 0,
+      "bbox": [
+        299.75,
+        297.0,
+        25.5,
+        29.0
+      ],
+      "area": 739.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0126:0",
+      "original_class": "0"
+    },
+    {
+      "id": 122,
+      "image_id": 126,
+      "category_id": 0,
+      "bbox": [
+        275.0,
+        402.5,
+        42.0,
+        26.0
+      ],
+      "area": 1092.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0131:0",
+      "original_class": "0"
+    },
+    {
+      "id": 134,
+      "image_id": 138,
+      "category_id": 0,
+      "bbox": [
+        262.5,
+        345.0,
+        43.0,
+        35.0
+      ],
+      "area": 1505.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0143:0",
+      "original_class": "0"
+    },
+    {
+      "id": 175,
+      "image_id": 179,
+      "category_id": 0,
+      "bbox": [
+        305.75,
+        254.0,
+        30.5,
+        24.0
+      ],
+      "area": 732.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0185:0",
+      "original_class": "0"
+    },
+    {
+      "id": 187,
+      "image_id": 190,
+      "category_id": 0,
+      "bbox": [
+        296.0,
+        353.0,
+        41.0,
+        37.0
+      ],
+      "area": 1517.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0197:0",
+      "original_class": "0"
+    },
+    {
+      "id": 195,
+      "image_id": 198,
+      "category_id": 0,
+      "bbox": [
+        115.0,
+        408.25,
+        45.0,
+        38.5
+      ],
+      "area": 1732.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0205:0",
+      "original_class": "0"
+    },
+    {
+      "id": 201,
+      "image_id": 204,
+      "category_id": 0,
+      "bbox": [
+        282.75,
+        299.5,
+        22.5,
+        34.0
+      ],
+      "area": 765.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0211:0",
+      "original_class": "0"
+    },
+    {
+      "id": 202,
+      "image_id": 205,
+      "category_id": 0,
+      "bbox": [
+        290.25,
+        291.0,
+        89.5,
+        111.0
+      ],
+      "area": 9934.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0212:0",
+      "original_class": "0"
+    },
+    {
+      "id": 219,
+      "image_id": 223,
+      "category_id": 0,
+      "bbox": [
+        419.0,
+        254.25,
+        40.0,
+        44.5
+      ],
+      "area": 1780.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0230:0",
+      "original_class": "0"
+    },
+    {
+      "id": 271,
+      "image_id": 277,
+      "category_id": 0,
+      "bbox": [
+        306.75,
+        298.75,
+        38.5,
+        38.5
+      ],
+      "area": 1482.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0287:0",
+      "original_class": "0"
+    },
+    {
+      "id": 272,
+      "image_id": 278,
+      "category_id": 0,
+      "bbox": [
+        257.75,
+        299.5,
+        34.5,
+        32.0
+      ],
+      "area": 1104.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0288:0",
+      "original_class": "0"
+    },
+    {
+      "id": 278,
+      "image_id": 284,
+      "category_id": 0,
+      "bbox": [
+        315.25,
+        251.0,
+        72.5,
+        60.0
+      ],
+      "area": 4350.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0294:0",
+      "original_class": "0"
+    },
+    {
+      "id": 296,
+      "image_id": 303,
+      "category_id": 0,
+      "bbox": [
+        322.5,
+        287.0,
+        43.0,
+        44.0
+      ],
+      "area": 1892.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0314:0",
+      "original_class": "0"
+    },
+    {
+      "id": 297,
+      "image_id": 304,
+      "category_id": 0,
+      "bbox": [
+        241.75,
+        266.0,
+        57.5,
+        43.0
+      ],
+      "area": 2472.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0315:0",
+      "original_class": "0"
+    },
+    {
+      "id": 310,
+      "image_id": 317,
+      "category_id": 0,
+      "bbox": [
+        279.0,
+        324.25,
+        44.0,
+        35.5
+      ],
+      "area": 1562.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0329:0",
+      "original_class": "0"
+    },
+    {
+      "id": 323,
+      "image_id": 330,
+      "category_id": 0,
+      "bbox": [
+        394.5,
+        358.5,
+        63.0,
+        79.0
+      ],
+      "area": 4977.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0343:0",
+      "original_class": "0"
+    },
+    {
+      "id": 329,
+      "image_id": 336,
+      "category_id": 0,
+      "bbox": [
+        403.75,
+        233.5,
+        55.5,
+        46.0
+      ],
+      "area": 2553.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0349:0",
+      "original_class": "0"
+    },
+    {
+      "id": 357,
+      "image_id": 364,
+      "category_id": 0,
+      "bbox": [
+        198.25,
+        188.75,
+        55.5,
+        57.5
+      ],
+      "area": 3191.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0377:0",
+      "original_class": "0"
+    },
+    {
+      "id": 385,
+      "image_id": 391,
+      "category_id": 0,
+      "bbox": [
+        344.75,
+        258.0,
+        17.5,
+        18.0
+      ],
+      "area": 315.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0404:0",
+      "original_class": "0"
+    },
+    {
+      "id": 394,
+      "image_id": 399,
+      "category_id": 0,
+      "bbox": [
+        288.25,
+        366.5,
+        57.5,
+        40.0
+      ],
+      "area": 2300.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0412:0",
+      "original_class": "0"
+    },
+    {
+      "id": 426,
+      "image_id": 431,
+      "category_id": 0,
+      "bbox": [
+        264.0,
+        217.25,
+        67.0,
+        65.5
+      ],
+      "area": 4388.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0444:0",
+      "original_class": "0"
+    },
+    {
+      "id": 443,
+      "image_id": 448,
+      "category_id": 0,
+      "bbox": [
+        296.5,
+        366.5,
+        53.0,
+        37.0
+      ],
+      "area": 1961.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0461:0",
+      "original_class": "0"
+    },
+    {
+      "id": 460,
+      "image_id": 465,
+      "category_id": 0,
+      "bbox": [
+        202.75,
+        142.25,
+        196.5,
+        125.5
+      ],
+      "area": 24660.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0478:0",
+      "original_class": "0"
+    },
+    {
+      "id": 520,
+      "image_id": 525,
+      "category_id": 0,
+      "bbox": [
+        262.5,
+        307.75,
+        31.0,
+        23.5
+      ],
+      "area": 728.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0540:0",
+      "original_class": "0"
+    },
+    {
+      "id": 528,
+      "image_id": 531,
+      "category_id": 0,
+      "bbox": [
+        225.25,
+        265.0,
+        36.5,
+        37.0
+      ],
+      "area": 1350.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0546:0",
+      "original_class": "0"
+    },
+    {
+      "id": 529,
+      "image_id": 532,
+      "category_id": 0,
+      "bbox": [
+        292.25,
+        313.0,
+        43.5,
+        36.0
+      ],
+      "area": 1566.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0547:0",
+      "original_class": "0"
+    },
+    {
+      "id": 532,
+      "image_id": 535,
+      "category_id": 0,
+      "bbox": [
+        208.0,
+        273.25,
+        68.0,
+        42.5
+      ],
+      "area": 2890.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0550:0",
+      "original_class": "0"
+    },
+    {
+      "id": 536,
+      "image_id": 539,
+      "category_id": 0,
+      "bbox": [
+        285.0,
+        261.5,
+        39.0,
+        33.0
+      ],
+      "area": 1287.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0554:0",
+      "original_class": "0"
+    },
+    {
+      "id": 545,
+      "image_id": 547,
+      "category_id": 0,
+      "bbox": [
+        204.75,
+        203.75,
+        38.5,
+        34.5
+      ],
+      "area": 1328.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0562:0",
+      "original_class": "0"
+    },
+    {
+      "id": 550,
+      "image_id": 552,
+      "category_id": 0,
+      "bbox": [
+        248.25,
+        213.25,
+        37.5,
+        30.5
+      ],
+      "area": 1143.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0567:0",
+      "original_class": "0"
+    },
+    {
+      "id": 551,
+      "image_id": 553,
+      "category_id": 0,
+      "bbox": [
+        365.5,
+        300.25,
+        49.0,
+        52.5
+      ],
+      "area": 2572.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0568:0",
+      "original_class": "0"
+    },
+    {
+      "id": 557,
+      "image_id": 559,
+      "category_id": 0,
+      "bbox": [
+        210.25,
+        235.25,
+        58.5,
+        70.5
+      ],
+      "area": 4124.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0574:0",
+      "original_class": "0"
+    },
+    {
+      "id": 609,
+      "image_id": 611,
+      "category_id": 0,
+      "bbox": [
+        234.75,
+        345.75,
+        46.5,
+        56.5
+      ],
+      "area": 2627.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0629:0",
+      "original_class": "0"
+    },
+    {
+      "id": 621,
+      "image_id": 625,
+      "category_id": 0,
+      "bbox": [
+        316.5,
+        276.75,
+        41.0,
+        34.5
+      ],
+      "area": 1414.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0644:0",
+      "original_class": "0"
+    },
+    {
+      "id": 627,
+      "image_id": 631,
+      "category_id": 0,
+      "bbox": [
+        309.5,
+        229.0,
+        86.0,
+        59.0
+      ],
+      "area": 5074.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0650:0",
+      "original_class": "0"
+    },
+    {
+      "id": 638,
+      "image_id": 641,
+      "category_id": 0,
+      "bbox": [
+        243.0,
+        368.5,
+        54.0,
+        47.0
+      ],
+      "area": 2538.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0660:0",
+      "original_class": "0"
+    },
+    {
+      "id": 642,
+      "image_id": 645,
+      "category_id": 0,
+      "bbox": [
+        330.0,
+        411.25,
+        76.0,
+        54.5
+      ],
+      "area": 4142.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0664:0",
+      "original_class": "0"
+    },
+    {
+      "id": 651,
+      "image_id": 655,
+      "category_id": 0,
+      "bbox": [
+        394.75,
+        377.0,
+        37.5,
+        44.0
+      ],
+      "area": 1650.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0675:0",
+      "original_class": "0"
+    },
+    {
+      "id": 652,
+      "image_id": 655,
+      "category_id": 0,
+      "bbox": [
+        177.5,
+        227.75,
+        60.0,
+        49.5
+      ],
+      "area": 2970.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0675:1",
+      "original_class": "0"
+    },
+    {
+      "id": 679,
+      "image_id": 680,
+      "category_id": 0,
+      "bbox": [
+        237.25,
+        364.0,
+        100.5,
+        89.0
+      ],
+      "area": 8944.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0702:0",
+      "original_class": "0"
+    },
+    {
+      "id": 728,
+      "image_id": 729,
+      "category_id": 0,
+      "bbox": [
+        258.0,
+        306.25,
+        53.0,
+        37.5
+      ],
+      "area": 1987.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0754:0",
+      "original_class": "0"
+    },
+    {
+      "id": 729,
+      "image_id": 730,
+      "category_id": 0,
+      "bbox": [
+        246.75,
+        260.5,
+        47.5,
+        65.0
+      ],
+      "area": 3087.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0755:0",
+      "original_class": "0"
+    },
+    {
+      "id": 764,
+      "image_id": 765,
+      "category_id": 0,
+      "bbox": [
+        283.75,
+        337.5,
+        56.5,
+        30.0
+      ],
+      "area": 1695.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0801:0",
+      "original_class": "0"
+    },
+    {
+      "id": 772,
+      "image_id": 773,
+      "category_id": 0,
+      "bbox": [
+        210.5,
+        287.25,
+        36.0,
+        43.5
+      ],
+      "area": 1566.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0811:0",
+      "original_class": "0"
+    },
+    {
+      "id": 793,
+      "image_id": 794,
+      "category_id": 0,
+      "bbox": [
+        287.75,
+        438.75,
+        82.5,
+        55.5
+      ],
+      "area": 4578.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0833:0",
+      "original_class": "0"
+    },
+    {
+      "id": 807,
+      "image_id": 806,
+      "category_id": 0,
+      "bbox": [
+        313.25,
+        266.75,
+        44.5,
+        40.5
+      ],
+      "area": 1802.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0848:0",
+      "original_class": "0"
+    },
+    {
+      "id": 808,
+      "image_id": 807,
+      "category_id": 0,
+      "bbox": [
+        295.75,
+        181.25,
+        41.5,
+        66.5
+      ],
+      "area": 2759.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0849:0",
+      "original_class": "0"
+    },
+    {
+      "id": 836,
+      "image_id": 832,
+      "category_id": 0,
+      "bbox": [
+        323.75,
+        467.25,
+        82.5,
+        67.5
+      ],
+      "area": 5568.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0875:0",
+      "original_class": "0"
+    },
+    {
+      "id": 892,
+      "image_id": 887,
+      "category_id": 0,
+      "bbox": [
+        272.75,
+        348.25,
+        25.5,
+        36.5
+      ],
+      "area": 930.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0941:0",
+      "original_class": "0"
+    },
+    {
+      "id": 912,
+      "image_id": 906,
+      "category_id": 0,
+      "bbox": [
+        186.5,
+        333.25,
+        76.0,
+        70.5
+      ],
+      "area": 5358.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0962:0",
+      "original_class": "0"
+    },
+    {
+      "id": 926,
+      "image_id": 919,
+      "category_id": 0,
+      "bbox": [
+        252.0,
+        372.0,
+        35.0,
+        35.0
+      ],
+      "area": 1225.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_0976:0",
+      "original_class": "0"
+    },
+    {
+      "id": 955,
+      "image_id": 947,
+      "category_id": 0,
+      "bbox": [
+        402.5,
+        288.5,
+        9.0,
+        12.0
+      ],
+      "area": 108.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1004:0",
+      "original_class": "0"
+    },
+    {
+      "id": 958,
+      "image_id": 950,
+      "category_id": 0,
+      "bbox": [
+        252.75,
+        423.5,
+        36.5,
+        38.0
+      ],
+      "area": 1387.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1007:0",
+      "original_class": "0"
+    },
+    {
+      "id": 959,
+      "image_id": 951,
+      "category_id": 0,
+      "bbox": [
+        237.0,
+        312.0,
+        36.0,
+        40.0
+      ],
+      "area": 1440.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1008:0",
+      "original_class": "0"
+    },
+    {
+      "id": 996,
+      "image_id": 987,
+      "category_id": 0,
+      "bbox": [
+        197.75,
+        310.5,
+        61.5,
+        58.0
+      ],
+      "area": 3567.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1045:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1017,
+      "image_id": 1006,
+      "category_id": 0,
+      "bbox": [
+        295.75,
+        186.5,
+        137.5,
+        148.0
+      ],
+      "area": 20350.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1064:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1024,
+      "image_id": 1014,
+      "category_id": 0,
+      "bbox": [
+        327.0,
+        373.5,
+        120.0,
+        115.0
+      ],
+      "area": 13800.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1072:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1050,
+      "image_id": 1040,
+      "category_id": 0,
+      "bbox": [
+        370.25,
+        335.5,
+        24.5,
+        19.0
+      ],
+      "area": 465.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1107:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1051,
+      "image_id": 1041,
+      "category_id": 0,
+      "bbox": [
+        177.75,
+        334.25,
+        44.5,
+        29.5
+      ],
+      "area": 1312.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1108:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1083,
+      "image_id": 1072,
+      "category_id": 0,
+      "bbox": [
+        274.0,
+        329.5,
+        11.0,
+        13.0
+      ],
+      "area": 143.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1140:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1091,
+      "image_id": 1080,
+      "category_id": 0,
+      "bbox": [
+        284.0,
+        104.5,
+        136.0,
+        129.0
+      ],
+      "area": 17544.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1148:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1092,
+      "image_id": 1081,
+      "category_id": 0,
+      "bbox": [
+        158.5,
+        258.25,
+        75.0,
+        83.5
+      ],
+      "area": 6262.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1149:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1099,
+      "image_id": 1088,
+      "category_id": 0,
+      "bbox": [
+        248.25,
+        233.25,
+        121.5,
+        130.5
+      ],
+      "area": 15855.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1156:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1134,
+      "image_id": 1123,
+      "category_id": 0,
+      "bbox": [
+        301.5,
+        298.0,
+        44.0,
+        27.0
+      ],
+      "area": 1188.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1193:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1165,
+      "image_id": 1153,
+      "category_id": 0,
+      "bbox": [
+        218.25,
+        277.25,
+        69.5,
+        72.5
+      ],
+      "area": 5038.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1223:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1196,
+      "image_id": 1184,
+      "category_id": 0,
+      "bbox": [
+        406.75,
+        247.0,
+        17.5,
+        21.0
+      ],
+      "area": 367.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1256:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1197,
+      "image_id": 1184,
+      "category_id": 0,
+      "bbox": [
+        399.75,
+        252.75,
+        20.5,
+        26.5
+      ],
+      "area": 543.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1256:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1212,
+      "image_id": 1198,
+      "category_id": 0,
+      "bbox": [
+        182.75,
+        363.25,
+        42.5,
+        15.5
+      ],
+      "area": 658.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1280:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1218,
+      "image_id": 1204,
+      "category_id": 0,
+      "bbox": [
+        4.5,
+        520.75,
+        68.0,
+        54.5
+      ],
+      "area": 3706.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1287:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1223,
+      "image_id": 1209,
+      "category_id": 0,
+      "bbox": [
+        104.25,
+        320.5,
+        99.5,
+        77.0
+      ],
+      "area": 7661.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1292:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1226,
+      "image_id": 1212,
+      "category_id": 0,
+      "bbox": [
+        266.25,
+        277.75,
+        43.5,
+        43.5
+      ],
+      "area": 1892.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1295:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1270,
+      "image_id": 1255,
+      "category_id": 0,
+      "bbox": [
+        369.5,
+        265.25,
+        28.0,
+        25.5
+      ],
+      "area": 714.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1339:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1271,
+      "image_id": 1256,
+      "category_id": 0,
+      "bbox": [
+        355.25,
+        329.25,
+        25.5,
+        19.5
+      ],
+      "area": 497.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1340:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1272,
+      "image_id": 1256,
+      "category_id": 0,
+      "bbox": [
+        312.75,
+        214.0,
+        18.5,
+        22.0
+      ],
+      "area": 407.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1340:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1273,
+      "image_id": 1256,
+      "category_id": 0,
+      "bbox": [
+        66.0,
+        588.75,
+        21.0,
+        21.5
+      ],
+      "area": 451.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1340:2",
+      "original_class": "0"
+    },
+    {
+      "id": 1296,
+      "image_id": 1277,
+      "category_id": 0,
+      "bbox": [
+        244.25,
+        387.75,
+        77.5,
+        33.5
+      ],
+      "area": 2596.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1361:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1342,
+      "image_id": 1327,
+      "category_id": 0,
+      "bbox": [
+        244.0,
+        410.75,
+        111.0,
+        81.5
+      ],
+      "area": 9046.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1415:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1346,
+      "image_id": 1331,
+      "category_id": 0,
+      "bbox": [
+        244.5,
+        324.0,
+        48.0,
+        44.0
+      ],
+      "area": 2112.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1419:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1354,
+      "image_id": 1339,
+      "category_id": 0,
+      "bbox": [
+        376.75,
+        390.0,
+        50.5,
+        50.0
+      ],
+      "area": 2525.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1428:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1363,
+      "image_id": 1348,
+      "category_id": 0,
+      "bbox": [
+        210.5,
+        353.25,
+        85.0,
+        57.5
+      ],
+      "area": 4887.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1446:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1370,
+      "image_id": 1355,
+      "category_id": 0,
+      "bbox": [
+        347.75,
+        303.75,
+        98.5,
+        78.5
+      ],
+      "area": 7732.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1453:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1418,
+      "image_id": 1398,
+      "category_id": 0,
+      "bbox": [
+        243.0,
+        241.0,
+        68.0,
+        56.0
+      ],
+      "area": 3808.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1496:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1444,
+      "image_id": 1420,
+      "category_id": 0,
+      "bbox": [
+        306.25,
+        446.5,
+        117.5,
+        76.0
+      ],
+      "area": 8930.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1518:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1467,
+      "image_id": 1439,
+      "category_id": 0,
+      "bbox": [
+        309.25,
+        363.0,
+        26.5,
+        27.0
+      ],
+      "area": 715.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1537:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1489,
+      "image_id": 1458,
+      "category_id": 0,
+      "bbox": [
+        235.25,
+        388.25,
+        18.5,
+        11.5
+      ],
+      "area": 212.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1557:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1493,
+      "image_id": 1462,
+      "category_id": 0,
+      "bbox": [
+        213.5,
+        354.0,
+        44.0,
+        22.0
+      ],
+      "area": 968.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1561:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1494,
+      "image_id": 1462,
+      "category_id": 0,
+      "bbox": [
+        278.75,
+        209.75,
+        53.5,
+        48.5
+      ],
+      "area": 2594.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1561:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1495,
+      "image_id": 1463,
+      "category_id": 0,
+      "bbox": [
+        218.0,
+        298.75,
+        25.0,
+        21.5
+      ],
+      "area": 537.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1562:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1496,
+      "image_id": 1464,
+      "category_id": 0,
+      "bbox": [
+        314.0,
+        347.75,
+        44.0,
+        25.5
+      ],
+      "area": 1122.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1563:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1521,
+      "image_id": 1486,
+      "category_id": 0,
+      "bbox": [
+        309.5,
+        364.75,
+        26.0,
+        32.5
+      ],
+      "area": 845.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1585:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1534,
+      "image_id": 1497,
+      "category_id": 0,
+      "bbox": [
+        270.0,
+        231.75,
+        35.0,
+        29.5
+      ],
+      "area": 1032.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1596:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1556,
+      "image_id": 1518,
+      "category_id": 0,
+      "bbox": [
+        327.0,
+        327.75,
+        51.0,
+        37.5
+      ],
+      "area": 1912.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1617:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1557,
+      "image_id": 1518,
+      "category_id": 0,
+      "bbox": [
+        462.5,
+        538.75,
+        39.0,
+        33.5
+      ],
+      "area": 1306.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1617:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1600,
+      "image_id": 1559,
+      "category_id": 0,
+      "bbox": [
+        271.75,
+        317.5,
+        35.5,
+        28.0
+      ],
+      "area": 994.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1660:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1602,
+      "image_id": 1561,
+      "category_id": 0,
+      "bbox": [
+        212.5,
+        323.75,
+        52.0,
+        29.5
+      ],
+      "area": 1534.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1662:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1610,
+      "image_id": 1569,
+      "category_id": 0,
+      "bbox": [
+        405.5,
+        332.75,
+        28.0,
+        19.5
+      ],
+      "area": 546.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1670:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1611,
+      "image_id": 1569,
+      "category_id": 0,
+      "bbox": [
+        444.0,
+        515.75,
+        30.0,
+        23.5
+      ],
+      "area": 705.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1670:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1618,
+      "image_id": 1578,
+      "category_id": 0,
+      "bbox": [
+        294.25,
+        258.5,
+        32.5,
+        24.0
+      ],
+      "area": 780.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1680:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1640,
+      "image_id": 1600,
+      "category_id": 0,
+      "bbox": [
+        298.5,
+        281.5,
+        117.0,
+        72.0
+      ],
+      "area": 8424.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1702:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1652,
+      "image_id": 1610,
+      "category_id": 0,
+      "bbox": [
+        290.75,
+        281.5,
+        33.5,
+        21.0
+      ],
+      "area": 703.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1712:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1653,
+      "image_id": 1611,
+      "category_id": 0,
+      "bbox": [
+        331.0,
+        473.25,
+        32.0,
+        23.5
+      ],
+      "area": 752.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1713:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1667,
+      "image_id": 1625,
+      "category_id": 0,
+      "bbox": [
+        359.75,
+        264.25,
+        19.5,
+        12.5
+      ],
+      "area": 243.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1727:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1675,
+      "image_id": 1633,
+      "category_id": 0,
+      "bbox": [
+        285.25,
+        259.0,
+        33.5,
+        43.0
+      ],
+      "area": 1440.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1735:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1684,
+      "image_id": 1642,
+      "category_id": 0,
+      "bbox": [
+        225.25,
+        450.75,
+        168.5,
+        98.5
+      ],
+      "area": 16597.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1744:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1694,
+      "image_id": 1652,
+      "category_id": 0,
+      "bbox": [
+        264.5,
+        324.0,
+        179.0,
+        161.0
+      ],
+      "area": 28819.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1754:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1704,
+      "image_id": 1661,
+      "category_id": 0,
+      "bbox": [
+        239.25,
+        313.5,
+        102.5,
+        65.0
+      ],
+      "area": 6662.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1763:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1735,
+      "image_id": 1692,
+      "category_id": 0,
+      "bbox": [
+        309.0,
+        209.5,
+        74.0,
+        65.0
+      ],
+      "area": 4810.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1794:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1762,
+      "image_id": 1719,
+      "category_id": 0,
+      "bbox": [
+        268.0,
+        353.5,
+        70.0,
+        56.0
+      ],
+      "area": 3920.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1821:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1765,
+      "image_id": 1721,
+      "category_id": 0,
+      "bbox": [
+        367.5,
+        431.25,
+        89.0,
+        74.5
+      ],
+      "area": 6630.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1823:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1773,
+      "image_id": 1729,
+      "category_id": 0,
+      "bbox": [
+        271.0,
+        441.0,
+        55.0,
+        28.0
+      ],
+      "area": 1540.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1831:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1775,
+      "image_id": 1731,
+      "category_id": 0,
+      "bbox": [
+        296.75,
+        420.75,
+        32.5,
+        13.5
+      ],
+      "area": 438.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1833:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1787,
+      "image_id": 1743,
+      "category_id": 0,
+      "bbox": [
+        234.0,
+        278.0,
+        19.0,
+        9.0
+      ],
+      "area": 171.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1845:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1788,
+      "image_id": 1743,
+      "category_id": 0,
+      "bbox": [
+        176.75,
+        152.75,
+        7.5,
+        10.5
+      ],
+      "area": 78.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1845:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1789,
+      "image_id": 1743,
+      "category_id": 0,
+      "bbox": [
+        184.25,
+        150.5,
+        5.5,
+        6.0
+      ],
+      "area": 33.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1845:2",
+      "original_class": "0"
+    },
+    {
+      "id": 1803,
+      "image_id": 1756,
+      "category_id": 0,
+      "bbox": [
+        221.0,
+        314.25,
+        92.0,
+        74.5
+      ],
+      "area": 6854.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1859:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1827,
+      "image_id": 1779,
+      "category_id": 0,
+      "bbox": [
+        315.25,
+        431.0,
+        140.5,
+        99.0
+      ],
+      "area": 13909.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1883:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1834,
+      "image_id": 1786,
+      "category_id": 0,
+      "bbox": [
+        339.0,
+        384.0,
+        17.0,
+        11.0
+      ],
+      "area": 187.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1890:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1838,
+      "image_id": 1790,
+      "category_id": 0,
+      "bbox": [
+        331.25,
+        348.5,
+        66.5,
+        45.0
+      ],
+      "area": 2992.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1894:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1850,
+      "image_id": 1802,
+      "category_id": 0,
+      "bbox": [
+        366.25,
+        343.0,
+        63.5,
+        49.0
+      ],
+      "area": 3111.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1906:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1857,
+      "image_id": 1809,
+      "category_id": 0,
+      "bbox": [
+        337.0,
+        286.0,
+        21.0,
+        21.0
+      ],
+      "area": 441.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1913:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1864,
+      "image_id": 1816,
+      "category_id": 0,
+      "bbox": [
+        366.25,
+        274.5,
+        38.5,
+        33.0
+      ],
+      "area": 1270.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1922:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1865,
+      "image_id": 1817,
+      "category_id": 0,
+      "bbox": [
+        283.25,
+        312.5,
+        59.5,
+        55.0
+      ],
+      "area": 3272.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1923:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1876,
+      "image_id": 1828,
+      "category_id": 0,
+      "bbox": [
+        184.5,
+        262.0,
+        114.0,
+        67.0
+      ],
+      "area": 7638.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1934:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1890,
+      "image_id": 1840,
+      "category_id": 0,
+      "bbox": [
+        171.0,
+        419.5,
+        50.0,
+        29.0
+      ],
+      "area": 1450.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1946:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1891,
+      "image_id": 1841,
+      "category_id": 0,
+      "bbox": [
+        290.5,
+        389.5,
+        22.0,
+        12.0
+      ],
+      "area": 264.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1947:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1892,
+      "image_id": 1841,
+      "category_id": 0,
+      "bbox": [
+        290.75,
+        383.5,
+        18.5,
+        11.0
+      ],
+      "area": 203.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1947:1",
+      "original_class": "0"
+    },
+    {
+      "id": 1901,
+      "image_id": 1849,
+      "category_id": 0,
+      "bbox": [
+        314.0,
+        316.5,
+        70.0,
+        58.0
+      ],
+      "area": 4060.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1955:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1938,
+      "image_id": 1885,
+      "category_id": 0,
+      "bbox": [
+        326.25,
+        297.25,
+        121.5,
+        84.5
+      ],
+      "area": 10266.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_1992:0",
+      "original_class": "0"
+    },
+    {
+      "id": 1998,
+      "image_id": 1942,
+      "category_id": 0,
+      "bbox": [
+        307.5,
+        228.75,
+        24.0,
+        15.5
+      ],
+      "area": 372.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2051:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2001,
+      "image_id": 1945,
+      "category_id": 0,
+      "bbox": [
+        326.5,
+        292.25,
+        115.0,
+        94.5
+      ],
+      "area": 10867.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2054:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2004,
+      "image_id": 1948,
+      "category_id": 0,
+      "bbox": [
+        378.75,
+        366.75,
+        52.5,
+        58.5
+      ],
+      "area": 3071.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2057:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2008,
+      "image_id": 1952,
+      "category_id": 0,
+      "bbox": [
+        348.0,
+        245.0,
+        35.0,
+        60.0
+      ],
+      "area": 2100.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2061:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2018,
+      "image_id": 1962,
+      "category_id": 0,
+      "bbox": [
+        295.75,
+        273.5,
+        26.5,
+        26.0
+      ],
+      "area": 689.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2071:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2026,
+      "image_id": 1971,
+      "category_id": 0,
+      "bbox": [
+        389.25,
+        386.75,
+        25.5,
+        16.5
+      ],
+      "area": 420.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2080:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2041,
+      "image_id": 1984,
+      "category_id": 0,
+      "bbox": [
+        330.5,
+        340.0,
+        53.0,
+        43.0
+      ],
+      "area": 2279.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2093:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2048,
+      "image_id": 1991,
+      "category_id": 0,
+      "bbox": [
+        231.25,
+        360.75,
+        130.5,
+        93.5
+      ],
+      "area": 12201.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2100:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2060,
+      "image_id": 2003,
+      "category_id": 0,
+      "bbox": [
+        363.5,
+        248.0,
+        26.0,
+        29.0
+      ],
+      "area": 754.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2112:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2064,
+      "image_id": 2007,
+      "category_id": 0,
+      "bbox": [
+        309.25,
+        349.25,
+        84.5,
+        70.5
+      ],
+      "area": 5957.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2116:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2065,
+      "image_id": 2008,
+      "category_id": 0,
+      "bbox": [
+        331.0,
+        379.25,
+        70.0,
+        71.5
+      ],
+      "area": 5005.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2117:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2113,
+      "image_id": 2055,
+      "category_id": 0,
+      "bbox": [
+        344.0,
+        355.5,
+        58.0,
+        47.0
+      ],
+      "area": 2726.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2167:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2121,
+      "image_id": 2064,
+      "category_id": 0,
+      "bbox": [
+        307.25,
+        322.0,
+        96.5,
+        68.0
+      ],
+      "area": 6562.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2176:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2125,
+      "image_id": 2068,
+      "category_id": 0,
+      "bbox": [
+        271.75,
+        284.25,
+        79.5,
+        70.5
+      ],
+      "area": 5604.75,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2180:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2128,
+      "image_id": 2071,
+      "category_id": 0,
+      "bbox": [
+        284.5,
+        320.75,
+        27.0,
+        22.5
+      ],
+      "area": 607.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2183:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2148,
+      "image_id": 2090,
+      "category_id": 0,
+      "bbox": [
+        315.5,
+        303.25,
+        72.0,
+        74.5
+      ],
+      "area": 5364.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2202:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2156,
+      "image_id": 2098,
+      "category_id": 0,
+      "bbox": [
+        404.0,
+        291.5,
+        18.0,
+        17.0
+      ],
+      "area": 306.0,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2211:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2157,
+      "image_id": 2098,
+      "category_id": 0,
+      "bbox": [
+        452.75,
+        384.0,
+        32.5,
+        37.0
+      ],
+      "area": 1202.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2211:1",
+      "original_class": "0"
+    },
+    {
+      "id": 2160,
+      "image_id": 2101,
+      "category_id": 0,
+      "bbox": [
+        317.25,
+        397.0,
+        75.5,
+        71.0
+      ],
+      "area": 5360.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2214:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2169,
+      "image_id": 2110,
+      "category_id": 0,
+      "bbox": [
+        240.25,
+        275.5,
+        98.5,
+        45.0
+      ],
+      "area": 4432.5,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2223:0",
+      "original_class": "0"
+    },
+    {
+      "id": 2189,
+      "image_id": 2128,
+      "category_id": 0,
+      "bbox": [
+        201.25,
+        272.25,
+        140.5,
+        102.5
+      ],
+      "area": 14401.25,
+      "iscrowd": 0,
+      "original_annotation_id": "Wheat_Coccin_2241:0",
+      "original_class": "0"
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "Coccinellidae",
+      "supercategory": "organism"
+    }
+  ]
+}

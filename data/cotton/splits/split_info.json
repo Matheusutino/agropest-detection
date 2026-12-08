@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "n_images": 414,
+  "targets": {
+    "train": 290,
+    "val": 41,
+    "test": 83
+  },
+  "class_coverage_log": [
+    "moved group 85 (class_14) train->val"
+  ],
+  "subset_log": [
+    "coverage seed: group 92 for class_15",
+    "coverage seed: group 86 for class_14",
+    "coverage seed: group 385 for class_17",
+    "coverage seed: group 181 for class_3",
+    "coverage seed: group 4 for class_0",
+    "coverage seed: group 169 for class_2",
+    "coverage seed: group 212 for class_5",
+    "coverage seed: group 227 for class_6",
+    "coverage seed: group 243 for class_7",
+    "coverage seed: group 291 for class_10",
+    "coverage seed: group 66 for class_12",
+    "coverage seed: group 75 for class_13",
+    "coverage seed: group 123 for class_18",
+    "coverage seed: group 150 for class_1",
+    "coverage seed: group 194 for class_4",
+    "coverage seed: group 358 for class_8",
+    "coverage seed: group 280 for class_9",
+    "coverage seed: group 45 for class_11",
+    "coverage seed: group 98 for class_16"
+  ]
+}

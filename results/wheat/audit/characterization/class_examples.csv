@@ -1,0 +1,3 @@
+category,image_id,global_image_id,n_boxes,size_target
+Coccinellidae,464,WHT_Wheat_Coccin_0477,1,class median
+none (negative image),43,WHT_Wheat_Coccin_0045,0,negative

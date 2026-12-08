@@ -1,0 +1,34 @@
+dataset,category,global_image_id,n_boxes,size_target
+INSECT12C,Euschistus heros (adult),I12C_img846,1,class median
+INSECT12C,Euschistus heros (nymph),I12C_img1671,1,class median
+INSECT12C,Diabrotica speciosa,I12C_img957,1,class median
+INSECT12C,Spodoptera albula,I12C_img526,1,class median
+INSECT12C,Gastropoda,I12C_img968,1,class median
+INSECT12C,Nezara viridula (adult),I12C_img85,1,class median
+INSECT12C,Coccinellidae,I12C_img89,1,class median
+INSECT12C,Anticarsia gemmatalis,I12C_img744,1,class median
+INSECT12C,Edessa meditabunda,I12C_img776,1,class median
+INSECT12C,Lagria villosa,I12C_img1765,1,class median
+INSECT12C,Rhammatocerus schistocercoides,I12C_img592,1,class median
+INSECT12C,Nezara viridula (nymph),I12C_img71,1,class median
+Cotton Insect Image Dataset,Agriotes spp.,COT_1094238_train_class_0_im13,1,class median
+Cotton Insect Image Dataset,Anthonomus grandis (adult),COT_1094238_train_class_1_im2,1,class median
+Cotton Insect Image Dataset,Miridae,COT_1094238_train_class_2_im5,1,class median
+Cotton Insect Image Dataset,Pectinophora gossypiella (adult),COT_1094243_valid_class_3_im14,1,class median
+Cotton Insect Image Dataset,Spodoptera littoralis (adult),COT_1094238_train_class_4_im13,1,class median
+Cotton Insect Image Dataset,Tetranychus urticae,COT_1094238_train_class_5_im13,1,class median
+Cotton Insect Image Dataset,Thrips tabaci,COT_1094238_train_class_6_im13,1,class median
+Cotton Insect Image Dataset,Aphididae,COT_1094238_train_class_7_im5,1,class median
+Cotton Insect Image Dataset,Bemisia tabaci,COT_1094238_train_class_8_im3,1,class median
+Cotton Insect Image Dataset,Earias insulana (adult),COT_1094238_train_class_9_im21,1,class median
+Cotton Insect Image Dataset,Helicoverpa armigera (adult),COT_1094238_train_class_10_im18,1,class median
+Cotton Insect Image Dataset,Chrysopidae,COT_1094243_valid_class_11_im4,1,class median
+Cotton Insect Image Dataset,Coccinellidae,COT_1094238_train_class_12_im8,1,class median
+Cotton Insect Image Dataset,Nabidae,COT_1094238_train_class_13_im19,1,class median
+Cotton Insect Image Dataset,Anthonomus grandis (larva),COT_1094238_train_class_14_im7,1,class median
+Cotton Insect Image Dataset,Pectinophora gossypiella (larva),COT_1094238_train_class_15_im5,1,class median
+Cotton Insect Image Dataset,Spodoptera littoralis (larva),COT_1094243_valid_class_16_im7,1,class median
+Cotton Insect Image Dataset,Earias insulana (larva),COT_1094243_valid_class_17_im1,1,class median
+Cotton Insect Image Dataset,Helicoverpa armigera (larva),COT_1094238_train_class_18_im13,1,class median
+Wheat Coccinellid,Coccinellidae,WHT_Wheat_Coccin_0477,1,class median
+Wheat Coccinellid,none (negative image),WHT_Wheat_Coccin_0045,0,negative

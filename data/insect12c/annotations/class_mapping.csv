@@ -1,0 +1,13 @@
+original_class,category_id,category,granularity,taxon,agronomic_role
+Euschistus_heros_adulto,0,Euschistus heros (adult),"species, developmental stage",Hemiptera: Pentatomidae,"pest (soybean, key)"
+Euschistus_heros_ninfa,1,Euschistus heros (nymph),"species, developmental stage",Hemiptera: Pentatomidae,"pest (soybean, key)"
+Diabrotica_speciosa,2,Diabrotica speciosa,species,Coleoptera: Chrysomelidae,"pest (soybean, maize, bean)"
+Spodoptera_albula,3,Spodoptera albula,species,Lepidoptera: Noctuidae,secondary pest (soybean defoliator)
+Gastropoda,4,Gastropoda,class (slugs/snails),Mollusca: Gastropoda,non-insect; occasional pest (no-till seedlings)
+Nezara_viridula_adulto,5,Nezara viridula (adult),"species, developmental stage",Hemiptera: Pentatomidae,pest (soybean)
+Coccinellidae,6,Coccinellidae,family,Coleoptera: Coccinellidae,natural enemy (predominantly predatory; not a pest)
+Anticarsia_gemmatalis,7,Anticarsia gemmatalis,species,Lepidoptera: Erebidae,"pest (soybean defoliator, key)"
+Edessa_meditabunda,8,Edessa meditabunda,species,Hemiptera: Pentatomidae,secondary pest (soybean)
+Lagria_villosa,9,Lagria villosa,species,Coleoptera: Tenebrionidae (Lagriinae),minor/occasional; low economic importance
+Rhammatocerus_schistocercoides,10,Rhammatocerus schistocercoides,species,Orthoptera: Acrididae,occasional pest (outbreaks in crops/pastures)
+Nezara_viridula_ninfa,11,Nezara viridula (nymph),"species, developmental stage",Hemiptera: Pentatomidae,pest (soybean)

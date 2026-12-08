@@ -1,0 +1,105 @@
+{
+  "n_images": 414,
+  "n_annotations_raw": 414,
+  "n_annotations_valid": 414,
+  "n_classes": 19,
+  "n_corrupted_images": 0,
+  "n_images_without_annotations": 0,
+  "n_exif_rotated": 0,
+  "n_exact_duplicate_pairs": 0,
+  "n_near_duplicate_pairs_grouped": 5,
+  "n_groups_size_gt1": 4,
+  "n_images_in_groups": 9,
+  "largest_group": 3,
+  "orb_min_inliers": 10,
+  "dataset": "cotton",
+  "n_normalized_image_copies": 4,
+  "issues_by_type": [
+    {
+      "issue": "box_out_of_bounds",
+      "n": 8
+    },
+    {
+      "issue": "no_trailing_newline",
+      "n": 414
+    }
+  ],
+  "class_counts": [
+    {
+      "original_class": "0",
+      "n": 25
+    },
+    {
+      "original_class": "1",
+      "n": 25
+    },
+    {
+      "original_class": "10",
+      "n": 25
+    },
+    {
+      "original_class": "11",
+      "n": 25
+    },
+    {
+      "original_class": "12",
+      "n": 25
+    },
+    {
+      "original_class": "13",
+      "n": 25
+    },
+    {
+      "original_class": "14",
+      "n": 8
+    },
+    {
+      "original_class": "15",
+      "n": 6
+    },
+    {
+      "original_class": "16",
+      "n": 25
+    },
+    {
+      "original_class": "17",
+      "n": 12
+    },
+    {
+      "original_class": "18",
+      "n": 25
+    },
+    {
+      "original_class": "2",
+      "n": 25
+    },
+    {
+      "original_class": "3",
+      "n": 14
+    },
+    {
+      "original_class": "4",
+      "n": 25
+    },
+    {
+      "original_class": "5",
+      "n": 25
+    },
+    {
+      "original_class": "6",
+      "n": 25
+    },
+    {
+      "original_class": "7",
+      "n": 24
+    },
+    {
+      "original_class": "8",
+      "n": 25
+    },
+    {
+      "original_class": "9",
+      "n": 25
+    }
+  ]
+}

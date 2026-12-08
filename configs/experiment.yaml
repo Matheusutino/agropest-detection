@@ -1,0 +1,90 @@
+# Central experiment configuration. Each dataset is an independent benchmark (own audit, split, trainings, results),
+# selected with `reproduce.py --dataset <name>`; every ``{dataset}`` placeholder below is resolved for that dataset.
+seed: 42
+image_size: 512
+
+datasets:
+  insect12c:
+    title: INSECT12C
+    raw: data/raw/insect12c/extracted
+    classes_file: data/raw/insect12c/repo/classes.txt
+    source: "GitHub repository of the INSECT12C dataset (Tetila et al.), see audit report"
+  cotton:
+    title: Cotton Insect Image Dataset
+    raw: data/raw/cotton/extracted/Cotton_Dataset
+    archive: data/raw/cotton/Cotton_Dataset.zip
+    source: "Zenodo record 17579307 (CC BY 4.0), Sandoval Fernandez, Perez-Nunez, Remeseiro (2025)"
+  wheat:
+    title: Wheat Coccinellid
+    raw: data/raw/wheat/extracted/train
+    archive: data/raw/wheat/Wheat_Coccinellid.zip
+    source: "Mendeley Data 10.17632/j9735xjspw.1 (CC BY 4.0), Grijalva et al. (2024), Data in Brief 55:110585"
+
+paths:
+  data: data/{dataset}
+  images: data/{dataset}/images         # one image per record, named <global_image_id>.<ext> (symlink or normalized copy)
+  annotations: data/{dataset}/annotations
+  splits: data/{dataset}/splits
+  formats: data/{dataset}/formats       # detector-specific views (symlinks + label files)
+  rq4_images: data/{dataset}/rq4
+  cache: data/{dataset}/cache
+  runs: checkpoints/runs/{dataset}
+  smoke_runs: checkpoints/smoke/{dataset}
+  predictions: predictions/{dataset}
+  results: results/{dataset}
+  figures: results/{dataset}           # figures are saved next to the tables of their stage (results/<d>/rqN/)
+
+split:
+  train: 0.70
+  val: 0.10
+  test: 0.20
+  # perceptual-hash Hamming distance at or below which two images are grouped as near duplicates
+  phash_max_distance: 6
+
+train_fractions: [0.10, 0.25, 0.50, 0.75, 1.00]
+
+training:
+  max_epochs: 100
+  patience: 15
+  effective_batch_size: 16
+  selection_metric: val_mAP50_95
+  # Tie-breaking rule: a checkpoint replaces the current best only on a strict improvement (>),
+  # so among equal validation scores the earliest epoch is kept.
+
+models:
+  yolov8s:
+    family: YOLO
+    checkpoint: checkpoints/pretrained/yolov8s.pt
+  yolo26s:
+    family: YOLO
+    checkpoint: checkpoints/pretrained/yolo26s.pt
+  dfine_s:
+    family: DETR
+    checkpoint: checkpoints/pretrained/dfine_s_coco.pth
+    repo: third_party/dfine
+    config: configs/dfine/custom/dfine_hgnetv2_s_custom.yml
+  rfdetr_s:
+    family: DETR
+    checkpoint: checkpoints/pretrained/rf-detr-small.pth
+
+evaluation:
+  max_dets: [1, 10, 100]
+  # Low confidence threshold so PR curves are complete; native output caps are recorded per detector.
+  conf_threshold: 0.001
+
+rq2:
+  # Initial bins (relative area = box area / image area, original image sizes).
+  bins: [0.0, 0.01, 0.05, 0.20, 1.0000001]
+  labels: [very_small, small, medium, large]
+  min_objects_per_bin_train: 100   # below this a bin is considered insufficient -> fall back to quantile bins
+
+rq4:
+  reference_long_side: 512
+  resolution_scales: [0.75, 0.50, 0.25]
+  gaussian_sigmas: [1, 2, 4]
+  brightness_factors: [0.8, 0.6, 0.4]
+
+efficiency:
+  warmup_iters: 50
+  batch_size: 1
+  precision: fp32

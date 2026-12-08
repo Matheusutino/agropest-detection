@@ -1,0 +1,47 @@
+\begin{table}[t]
+\centering\small
+\caption{RQ4: absolute (percentage points) and relative mAP@50:95 drops with respect to each model's clean reference baseline.}
+\label{tab:rq4_drops}
+\begin{tabular}{lllrllll}
+\toprule
+Model & Perturbation & Level & Param & Clean mAP & Degraded mAP & Abs. drop (pp) & Rel. drop (\%) \\
+\midrule
+YOLOv8-S & Resolution reduction & mild & 0.750000 & 38.8 & 38.0 & 0.8 & 2.1 \\
+YOLOv8-S & Resolution reduction & moderate & 0.500000 & 38.8 & 33.0 & 5.8 & 14.8 \\
+YOLOv8-S & Resolution reduction & severe & 0.250000 & 38.8 & 22.0 & 16.7 & 43.2 \\
+YOLOv8-S & Gaussian blur & mild & 1.000000 & 38.8 & 35.8 & 2.9 & 7.6 \\
+YOLOv8-S & Gaussian blur & moderate & 2.000000 & 38.8 & 22.8 & 15.9 & 41.1 \\
+YOLOv8-S & Gaussian blur & severe & 4.000000 & 38.8 & 15.8 & 23.0 & 59.3 \\
+YOLOv8-S & Brightness reduction & mild & 0.800000 & 38.8 & 39.1 & -0.4 & -0.9 \\
+YOLOv8-S & Brightness reduction & moderate & 0.600000 & 38.8 & 38.3 & 0.4 & 1.1 \\
+YOLOv8-S & Brightness reduction & severe & 0.400000 & 38.8 & 37.5 & 1.3 & 3.3 \\
+YOLO26-S & Resolution reduction & mild & 0.750000 & 37.1 & 35.8 & 1.3 & 3.4 \\
+YOLO26-S & Resolution reduction & moderate & 0.500000 & 37.1 & 32.7 & 4.4 & 11.8 \\
+YOLO26-S & Resolution reduction & severe & 0.250000 & 37.1 & 23.1 & 14.0 & 37.6 \\
+YOLO26-S & Gaussian blur & mild & 1.000000 & 37.1 & 34.4 & 2.7 & 7.3 \\
+YOLO26-S & Gaussian blur & moderate & 2.000000 & 37.1 & 25.1 & 12.0 & 32.3 \\
+YOLO26-S & Gaussian blur & severe & 4.000000 & 37.1 & 12.9 & 24.2 & 65.3 \\
+YOLO26-S & Brightness reduction & mild & 0.800000 & 37.1 & 37.4 & -0.4 & -1.0 \\
+YOLO26-S & Brightness reduction & moderate & 0.600000 & 37.1 & 37.2 & -0.2 & -0.4 \\
+YOLO26-S & Brightness reduction & severe & 0.400000 & 37.1 & 37.2 & -0.1 & -0.3 \\
+D-FINE-S & Resolution reduction & mild & 0.750000 & 36.7 & 33.9 & 2.8 & 7.6 \\
+D-FINE-S & Resolution reduction & moderate & 0.500000 & 36.7 & 29.5 & 7.2 & 19.6 \\
+D-FINE-S & Resolution reduction & severe & 0.250000 & 36.7 & 21.2 & 15.4 & 42.1 \\
+D-FINE-S & Gaussian blur & mild & 1.000000 & 36.7 & 31.7 & 4.9 & 13.5 \\
+D-FINE-S & Gaussian blur & moderate & 2.000000 & 36.7 & 22.6 & 14.0 & 38.3 \\
+D-FINE-S & Gaussian blur & severe & 4.000000 & 36.7 & 13.8 & 22.8 & 62.2 \\
+D-FINE-S & Brightness reduction & mild & 0.800000 & 36.7 & 36.3 & 0.4 & 1.1 \\
+D-FINE-S & Brightness reduction & moderate & 0.600000 & 36.7 & 35.4 & 1.3 & 3.5 \\
+D-FINE-S & Brightness reduction & severe & 0.400000 & 36.7 & 34.4 & 2.2 & 6.1 \\
+RF-DETR-S & Resolution reduction & mild & 0.750000 & 35.8 & 35.5 & 0.3 & 0.8 \\
+RF-DETR-S & Resolution reduction & moderate & 0.500000 & 35.8 & 33.9 & 1.9 & 5.2 \\
+RF-DETR-S & Resolution reduction & severe & 0.250000 & 35.8 & 28.1 & 7.7 & 21.6 \\
+RF-DETR-S & Gaussian blur & mild & 1.000000 & 35.8 & 35.5 & 0.3 & 0.7 \\
+RF-DETR-S & Gaussian blur & moderate & 2.000000 & 35.8 & 30.3 & 5.5 & 15.4 \\
+RF-DETR-S & Gaussian blur & severe & 4.000000 & 35.8 & 22.5 & 13.3 & 37.2 \\
+RF-DETR-S & Brightness reduction & mild & 0.800000 & 35.8 & 36.0 & -0.2 & -0.5 \\
+RF-DETR-S & Brightness reduction & moderate & 0.600000 & 35.8 & 35.9 & -0.1 & -0.4 \\
+RF-DETR-S & Brightness reduction & severe & 0.400000 & 35.8 & 35.1 & 0.7 & 1.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

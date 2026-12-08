@@ -1,0 +1,13 @@
+category,image_id,global_image_id,n_boxes,size_target
+Euschistus heros (adult),846,I12C_img846,1,class median
+Euschistus heros (nymph),1671,I12C_img1671,1,class median
+Diabrotica speciosa,957,I12C_img957,1,class median
+Spodoptera albula,526,I12C_img526,1,class median
+Gastropoda,968,I12C_img968,1,class median
+Nezara viridula (adult),85,I12C_img85,1,class median
+Coccinellidae,89,I12C_img89,1,class median
+Anticarsia gemmatalis,744,I12C_img744,1,class median
+Edessa meditabunda,776,I12C_img776,1,class median
+Lagria villosa,1765,I12C_img1765,1,class median
+Rhammatocerus schistocercoides,592,I12C_img592,1,class median
+Nezara viridula (nymph),71,I12C_img71,1,class median

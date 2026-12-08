@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Computational efficiency (FP32, batch 1, 512x512, native PyTorch implementations).}
+\label{tab:eff}
+\begin{tabular}{lrrrrrrrrrrrrrrrr}
+\toprule
+Model & Params (M) & Forward (ms/img, mean) & Forward (ms/img, median) & End-to-end (ms/img, mean) & End-to-end (ms/img, median) & Throughput (img/s, e2e, bs=1) & Throughput (img/s, forward, bs=1) & Inference peak GPU mem (MB) & Training peak GPU mem (MB) & Training time (min) & Training time per epoch (s) & Epochs run & Best epoch & Optimizer updates & Physical batch & Grad. accumulation \\
+\midrule
+YOLOv8-S & 11.140000 & 4.550000 & 4.550000 & 6.020000 & 6.020000 & 166.100000 & 219.700000 & 66.000000 & 2164.000000 & 6.600000 & 3.900000 & 100 & 91 & 1900 & 16 & 1 \\
+YOLO26-S & 9.960000 & 6.800000 & 6.780000 & 7.880000 & 7.860000 & 126.900000 & 147.100000 & 109.000000 & 3014.000000 & 4.400000 & 4.300000 & 62 & 47 & 1178 & 16 & 1 \\
+D-FINE-S & 10.240000 & 17.530000 & 17.230000 & 23.780000 & 23.670000 & 42.100000 & 57.000000 & 98.000000 & 5243.000000 & 20.700000 & 12.400000 & 100 & 90 & 1800 & 16 & 1 \\
+RF-DETR-S & 31.860000 & 15.760000 & 15.740000 & 19.030000 & 19.070000 & 52.600000 & 63.400000 & 225.000000 & 2762.000000 & 17.900000 & 23.800000 & 45 & 30 & 854 & 4 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,7 @@
+original_image_id,issue,detail
+img182,txt_xml_count_mismatch,txt=1 xml=2
+img528,txt_xml_count_mismatch,txt=2 xml=1
+img824,txt_xml_content_mismatch,xml=Euschistus_heros_ninfa txt=Euschistus_heros_ninfa max_abs_px_diff=6.0
+img1146,txt_xml_count_mismatch,txt=0 xml=2
+img631,box_non_positive_size,"ann=img631:0 bbox=[600.0, 9.0, 600.0, 158.0]"
+img631,box_degenerate_after_clip,"ann=img631:0 bbox=[600.0, 9.0, 600.0, 158.0]"

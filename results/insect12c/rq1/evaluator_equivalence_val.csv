@@ -1,0 +1,5 @@
+model,native_val_mAP50_95,common_val_mAP50_95,abs_diff_pp,native_metric
+YOLOv8-S,0.50328,0.5047626729287229,0.148267292872295,"Ultralytics DetMetrics fitness = mAP50-95 (w=[0,0,0,1]); val conf=0.001 iou=0.7, rect val batches"
+YOLO26-S,0.47923,0.4641818668200049,-1.5048133179995093,"Ultralytics DetMetrics fitness = mAP50-95 (w=[0,0,0,1]); val conf=0.001 iou=0.7, rect val batches"
+D-FINE-S,0.5048172924190546,0.5048157478939429,-0.00015445251116963377,"D-FINE CocoEvaluator (faster-coco-eval) AP@[.50:.95], EMA weights, maxDets 100, 300 top queries"
+RF-DETR-S,0.5768243074417114,0.5735953547139997,-0.32289527277117314,"rfdetr COCOEvalCallback mAP@50:95 (EMA weights), eval_max_dets=100"

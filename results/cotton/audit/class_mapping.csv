@@ -1,0 +1,20 @@
+original_class,category_id,category,name,granularity,taxon,agronomic_role
+0,0,class_0,Agriotes spp.,genus,Coleoptera: Elateridae,pest (wireworms)
+1,1,class_1,Anthonomus grandis (adult),"species, developmental stage",Coleoptera: Curculionidae,"pest (cotton boll weevil, key)"
+2,2,class_2,Miridae,family,Hemiptera: Miridae,pest (plant bugs)
+3,3,class_3,Pectinophora gossypiella (adult),"species, developmental stage",Lepidoptera: Gelechiidae,"pest (pink bollworm, key)"
+4,4,class_4,Spodoptera littoralis (adult),"species, developmental stage",Lepidoptera: Noctuidae,pest (cotton leafworm)
+5,5,class_5,Tetranychus urticae,species,Acari: Tetranychidae,pest (spider mite; not an insect)
+6,6,class_6,Thrips tabaci,species,Thysanoptera: Thripidae,pest
+7,7,class_7,Aphididae,family,Hemiptera: Aphididae,pest (aphids)
+8,8,class_8,Bemisia tabaci,species,Hemiptera: Aleyrodidae,pest (whitefly)
+9,9,class_9,Earias insulana (adult),"species, developmental stage",Lepidoptera: Nolidae,pest (spiny bollworm)
+10,10,class_10,Helicoverpa armigera (adult),"species, developmental stage",Lepidoptera: Noctuidae,"pest (cotton bollworm, key)"
+11,11,class_11,Chrysopidae,family,Neuroptera: Chrysopidae,natural enemy (lacewings)
+12,12,class_12,Coccinellidae,family,Coleoptera: Coccinellidae,natural enemy (lady beetles)
+13,13,class_13,Nabidae,family,Hemiptera: Nabidae,natural enemy (damsel bugs)
+14,14,class_14,Anthonomus grandis (larva),"species, developmental stage",Coleoptera: Curculionidae,"pest (cotton boll weevil, key)"
+15,15,class_15,Pectinophora gossypiella (larva),"species, developmental stage",Lepidoptera: Gelechiidae,"pest (pink bollworm, key)"
+16,16,class_16,Spodoptera littoralis (larva),"species, developmental stage",Lepidoptera: Noctuidae,pest (cotton leafworm)
+17,17,class_17,Earias insulana (larva),"species, developmental stage",Lepidoptera: Nolidae,pest (spiny bollworm)
+18,18,class_18,Helicoverpa armigera (larva),"species, developmental stage",Lepidoptera: Noctuidae,"pest (cotton bollworm, key)"

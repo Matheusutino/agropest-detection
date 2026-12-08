@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "n_images": 2133,
+  "targets": {
+    "train": 1493,
+    "val": 213,
+    "test": 427
+  },
+  "class_coverage_log": [],
+  "subset_log": [
+    "coverage seed: group 1666 for Coccinellidae"
+  ]
+}

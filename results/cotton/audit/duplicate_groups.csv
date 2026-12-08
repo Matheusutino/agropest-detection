@@ -1,0 +1,5 @@
+group_id,size,image_ids,global_image_ids,original_splits
+2,2,3 52,COT_1094238_train_class_0_im12 COT_1094238_train_class_11_im9,train train
+115,3,117 118 322,COT_1094238_train_class_17_im3 COT_1094238_train_class_17_im4 COT_1094243_valid_class_17_im1,train train val
+174,2,177 183,COT_1094238_train_class_3_im10 COT_1094238_train_class_3_im7,train train
+253,2,257 366,COT_1094238_train_class_8_im13 COT_1094243_valid_class_8_im23,train val

@@ -1,0 +1,180 @@
+{
+  "dataset": "cotton",
+  "dataset_info": {
+    "title": "Cotton Insect Image Dataset",
+    "raw": "data/raw/cotton/extracted/Cotton_Dataset",
+    "archive": "data/raw/cotton/Cotton_Dataset.zip",
+    "source": "Zenodo record 17579307 (CC BY 4.0), Sandoval Fernandez, Perez-Nunez, Remeseiro (2025)"
+  },
+  "frozen_at": "2026-12-04T13:55:36",
+  "note": "Frozen after audit/splitting/smoke tests and before any training of the main runs and any test evaluation. Smoke tests used only train/val data.",
+  "file_sha256": {
+    "data/cotton/annotations/dataset_coco.json": "0b33c38d49f8e10372aac723c286ff462dbe6ff136c7419dd01bfea6dbb60619",
+    "data/cotton/splits/split_manifest.csv": "9e6c31ab7ec5aefdb8f6a4ee4853a68ed0531a8d529e0bea339c9a51130597db",
+    "data/cotton/splits/train_subsets_manifest.csv": "9a1a1d65496acd7927f9fa78b89226f3c95746e1653c5bbbb740a1fca8ee6121",
+    "configs/experiment.yaml": "a4038f1b712787c63b590db588cc7794b4155cf28c245e7179e0fe6c2f02109e",
+    "results/cotton/rq2/frozen_bins.json": "bfa92381199f746018764916c6e18102ff2b55d7c05d043a5820801ccafa14f1"
+  },
+  "pretrained_checkpoints": {
+    "yolov8s": {
+      "path": "checkpoints/pretrained/yolov8s.pt",
+      "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a"
+    },
+    "yolo26s": {
+      "path": "checkpoints/pretrained/yolo26s.pt",
+      "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b"
+    },
+    "dfine_s": {
+      "path": "checkpoints/pretrained/dfine_s_coco.pth",
+      "sha256": "48a6c8cc43eb57186843f752e2e8461ddd3326e0d3c575e71e6e960844683e89"
+    },
+    "rfdetr_s": {
+      "path": "checkpoints/pretrained/rf-detr-small.pth",
+      "sha256": "d81979a9213a2109345158ce9232668df4c1ae52e9b8db3f2ec0a8cbad959b33"
+    }
+  },
+  "seed": 42,
+  "image_size": 512,
+  "training": {
+    "max_epochs": 100,
+    "patience": 15,
+    "effective_batch_size": 16,
+    "selection_metric": "val_mAP50_95"
+  },
+  "train_fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "rq2_bins": {
+    "bins": [
+      0.0,
+      0.21500833747599998,
+      0.477255051378,
+      1.0000001
+    ],
+    "labels": [
+      "small_q",
+      "medium_q",
+      "large_q"
+    ],
+    "rule": "training tertiles (initial bins insufficient)",
+    "initial_bin_train_counts": {
+      "very_small": 0,
+      "small": 13,
+      "medium": 79,
+      "large": 197
+    },
+    "train_counts": {
+      "large_q": 97,
+      "small_q": 96,
+      "medium_q": 96
+    }
+  },
+  "rq4": {
+    "reference_long_side": 512,
+    "resolution_scales": [
+      0.75,
+      0.5,
+      0.25
+    ],
+    "gaussian_sigmas": [
+      1,
+      2,
+      4
+    ],
+    "brightness_factors": [
+      0.8,
+      0.6,
+      0.4
+    ]
+  },
+  "evaluation": {
+    "max_dets": [
+      1,
+      10,
+      100
+    ],
+    "conf_threshold": 0.001
+  },
+  "detector_settings": {
+    "yolov8s/yolo26s": {
+      "interface": "ultralytics YOLO(...).train/predict",
+      "imgsz": 512,
+      "epochs": 100,
+      "patience": 15,
+      "batch": 16,
+      "nbs": 16,
+      "optimizer": "MuSGD (resolved from optimizer=auto at 100% regime)",
+      "lr0": 0.01,
+      "momentum": 0.9,
+      "warmup_bias_lr": 0.0,
+      "other_hyp": "library defaults (lrf=0.01 linear, warmup_epochs=3, weight_decay=5e-4, close_mosaic=10, mosaic=1.0, hsv 0.015/0.7/0.4, translate 0.1, scale 0.5, fliplr 0.5, randaugment n/a for detect, erasing n/a)",
+      "amp": true,
+      "deterministic": true,
+      "selection": "Ultralytics fitness = val mAP50-95, strict improvement",
+      "postprocess": "conf 0.001, NMS IoU 0.7 (YOLOv8), max_det 300; YOLO26 nms=False (NMS-free one-to-one head)",
+      "test_letterbox": "rect=False -> 512x512 square letterbox"
+    },
+    "dfine_s": {
+      "interface": "official repo DetSolver via tools/dfine_entry.py (isolated env envs/dfine)",
+      "num_classes": 19,
+      "config": "configs/dfine/custom/dfine_hgnetv2_s_custom.yml + overrides",
+      "tuning_checkpoint": "dfine_s_coco.pth",
+      "resolution": "Resize 512x512 train/val, eval_spatial_size [512,512], collate base_size 512, multi-scale off",
+      "batch": 16,
+      "lr": 0.0001,
+      "backbone_lr": 5e-05,
+      "lr_rule": "linear scaling from official 64/4e-4",
+      "warmup_iters": 500,
+      "ema": "decay 0.9999, 1000 warm-up updates (official)",
+      "epochs": 100,
+      "aug_stop_epoch": 90,
+      "amp": true,
+      "selection": "val AP50:95 (faster-coco-eval), EMA weights, strict improvement",
+      "postprocess": "DFINEPostProcessor top-300, no NMS"
+    },
+    "rfdetr_s": {
+      "interface": "rfdetr.RFDETRSmall(resolution=512).train/predict",
+      "batch": "4 x grad_accum 4 = 16",
+      "multi_scale": false,
+      "scale_jitter": true,
+      "early_stopping": "patience 15, min_delta 0, EMA",
+      "eval_max_dets": 100,
+      "other": "library defaults (lr 1e-4, lr_encoder 1.5e-4, wd 1e-4, EMA 0.993, step scheduler lr_drop 100, AMP auto)",
+      "postprocess": "top-300 (num_select), no NMS, threshold 0.001"
+    }
+  },
+  "environment": {
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "ultralytics": "8.4.226",
+      "rfdetr": "1.12.1",
+      "pycocotools": "2.0.11",
+      "faster-coco-eval": "1.8.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "opencv-python-headless": "5.1.0.95",
+      "pillow": "13.0.0",
+      "transformers": "5.25.1",
+      "supervision": "0.32.3",
+      "iterative-stratification": "0.1.9",
+      "imagehash": "4.3.2",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "cuda": "13.2",
+    "cudnn": 92600,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_total_memory_mb": 24082.875,
+    "nvidia_smi": "NVIDIA GeForce RTX 4090, 595.112.07, 24564 MiB",
+    "cpu": "Model name:                              13th Gen Intel(R) Core(TM) i5-13600KF",
+    "dfine_repo_revision": "956d1709314c2c6a4df6f34de232054578a7449f",
+    "dataset": "cotton"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "n_images": 1800,
+  "n_annotations_raw": 2758,
+  "n_annotations_valid": 2757,
+  "n_classes": 12,
+  "n_corrupted_images": 0,
+  "n_images_without_annotations": 0,
+  "n_exif_rotated": 0,
+  "n_exact_duplicate_pairs": 0,
+  "n_near_duplicate_pairs_grouped": 93,
+  "n_groups_size_gt1": 76,
+  "n_images_in_groups": 163,
+  "largest_group": 5,
+  "orb_min_inliers": 10,
+  "dataset": "insect12c",
+  "n_normalized_image_copies": 0,
+  "issues_by_type": [
+    {
+      "issue": "box_degenerate_after_clip",
+      "n": 1
+    },
+    {
+      "issue": "box_non_positive_size",
+      "n": 1
+    },
+    {
+      "issue": "txt_xml_content_mismatch",
+      "n": 1
+    },
+    {
+      "issue": "txt_xml_count_mismatch",
+      "n": 3
+    }
+  ],
+  "class_counts": [
+    {
+      "original_class": "Anticarsia_gemmatalis",
+      "n": 115
+    },
+    {
+      "original_class": "Coccinellidae",
+      "n": 120
+    },
+    {
+      "original_class": "Diabrotica_speciosa",
+      "n": 113
+    },
+    {
+      "original_class": "Edessa_meditabunda",
+      "n": 112
+    },
+    {
+      "original_class": "Euschistus_heros_adulto",
+      "n": 836
+    },
+    {
+      "original_class": "Euschistus_heros_ninfa",
+      "n": 801
+    },
+    {
+      "original_class": "Gastropoda",
+      "n": 170
+    },
+    {
+      "original_class": "Lagria_villosa",
+      "n": 67
+    },
+    {
+      "original_class": "Nezara_viridula_adulto",
+      "n": 125
+    },
+    {
+      "original_class": "Nezara_viridula_ninfa",
+      "n": 23
+    },
+    {
+      "original_class": "Rhammatocerus_schistocercoides",
+      "n": 37
+    },
+    {
+      "original_class": "Spodoptera_albula",
+      "n": 238
+    }
+  ]
+}

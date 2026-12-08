@@ -1,0 +1,30 @@
+[project]
+name = "agropest-detection"
+version = "0.1.0"
+description = "Empirical evaluation of modern object detectors for agricultural pest detection (INSECT12C, Cotton Insect Image Dataset, Wheat Coccinellid)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.5",
+    "torchvision>=0.20",
+    "ultralytics>=8.4.0",
+    "rfdetr[train]>=1.12.1",
+    "torch-hungarian==0.1.0rc0",
+    "pycocotools>=2.0.8",
+    "opencv-python-headless",
+    "pillow",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pyyaml",
+    "imagehash",
+    "iterative-stratification",
+    "scipy",
+    "tabulate",
+    "tensorboard>=2.22.0",
+    "jinja2>=3.1.6",
+]
+
+[tool.uv]
+package = false
+prerelease = "if-necessary-or-explicit"
+environments = ["sys_platform == 'linux'"]

@@ -1,0 +1,20 @@
+,train,val,test,test_fraction
+Agriotes spp.,17,3,5,0.2
+Anthonomus grandis (adult),18,2,5,0.2
+Miridae,17,3,5,0.2
+Pectinophora gossypiella (adult),10,1,3,0.214
+Spodoptera littoralis (adult),18,2,5,0.2
+Tetranychus urticae,17,3,5,0.2
+Thrips tabaci,17,3,5,0.2
+Aphididae,17,2,5,0.208
+Bemisia tabaci,18,2,5,0.2
+Earias insulana (adult),18,2,5,0.2
+Helicoverpa armigera (adult),17,3,5,0.2
+Chrysopidae,18,2,5,0.2
+Coccinellidae,17,3,5,0.2
+Nabidae,17,3,5,0.2
+Anthonomus grandis (larva),5,1,2,0.25
+Pectinophora gossypiella (larva),4,1,1,0.167
+Spodoptera littoralis (larva),18,2,5,0.2
+Earias insulana (larva),9,1,2,0.167
+Helicoverpa armigera (larva),17,3,5,0.2

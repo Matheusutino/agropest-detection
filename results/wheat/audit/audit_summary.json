@@ -1,0 +1,29 @@
+{
+  "n_images": 2133,
+  "n_annotations_raw": 2195,
+  "n_annotations_valid": 2195,
+  "n_classes": 1,
+  "n_corrupted_images": 0,
+  "n_images_without_annotations": 35,
+  "n_exif_rotated": 0,
+  "n_exact_duplicate_pairs": 0,
+  "n_near_duplicate_pairs_grouped": 158,
+  "n_groups_size_gt1": 125,
+  "n_images_in_groups": 283,
+  "largest_group": 7,
+  "orb_min_inliers": 10,
+  "dataset": "wheat",
+  "n_normalized_image_copies": 0,
+  "issues_by_type": [
+    {
+      "issue": "image_without_valid_annotations",
+      "n": 35
+    }
+  ],
+  "class_counts": [
+    {
+      "original_class": "0",
+      "n": 2195
+    }
+  ]
+}

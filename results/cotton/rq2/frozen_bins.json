@@ -1,0 +1,25 @@
+{
+  "bins": [
+    0.0,
+    0.21500833747599998,
+    0.477255051378,
+    1.0000001
+  ],
+  "labels": [
+    "small_q",
+    "medium_q",
+    "large_q"
+  ],
+  "rule": "training tertiles (initial bins insufficient)",
+  "initial_bin_train_counts": {
+    "very_small": 0,
+    "small": 13,
+    "medium": 79,
+    "large": 197
+  },
+  "train_counts": {
+    "large_q": 97,
+    "small_q": 96,
+    "medium_q": 96
+  }
+}

@@ -1,0 +1,9 @@
+,value
+images,2133.0
+objects,2195.0
+classes,1.0
+objects_per_image_mean,1.046
+objects_per_image_max,4.0
+images_multi_object,92.0
+images_multi_class,0.0
+imbalance_ratio_max_min,1.0

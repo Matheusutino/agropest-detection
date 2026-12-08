@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\caption{Expected object sizes at the 512-pixel network input.}
+\label{tab:box512}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+preprocessing & objects & min\_side\_lt4 & min\_side\_lt8 & min\_side\_lt16 & pct\_lt16 & median\_w & median\_h & median\_area\_px2 & median\_relative\_area \\
+\midrule
+letterbox (YOLO) & 414 & 0 & 0 & 0 & 0.00 & 267.80 & 244.80 & 66841.80 & 0.34 \\
+square resize (D-FINE, RF-DETR) & 414 & 0 & 0 & 0 & 0.00 & 286.10 & 309.90 & 88987.40 & 0.34 \\
+original resolution & 414 & 0 & 0 & 0 & 0.00 & 459.50 & 430.00 & 199860.00 & 0.34 \\
+\bottomrule
+\end{tabular}
+\end{table}

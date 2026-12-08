@@ -1,0 +1,33 @@
+Dataset,Category,Taxon,Role,Train,Val,Test,Total
+INSECT12C,Euschistus heros (adult),Hemiptera: Pentatomidae,"pest (soybean, key)",583,83,170,836
+INSECT12C,Euschistus heros (nymph),Hemiptera: Pentatomidae,"pest (soybean, key)",558,79,164,801
+INSECT12C,Diabrotica speciosa,Coleoptera: Chrysomelidae,"pest (soybean, maize, bean)",78,12,23,113
+INSECT12C,Spodoptera albula,Lepidoptera: Noctuidae,secondary pest (soybean defoliator),166,24,48,238
+INSECT12C,Gastropoda,Mollusca: Gastropoda,non-insect; occasional pest (no-till seedlings),114,16,40,170
+INSECT12C,Nezara viridula (adult),Hemiptera: Pentatomidae,pest (soybean),88,12,25,125
+INSECT12C,Coccinellidae,Coleoptera: Coccinellidae,natural enemy (predominantly predatory; not a pest),83,12,25,120
+INSECT12C,Anticarsia gemmatalis,Lepidoptera: Erebidae,"pest (soybean defoliator, key)",80,11,24,115
+INSECT12C,Edessa meditabunda,Hemiptera: Pentatomidae,secondary pest (soybean),77,11,24,112
+INSECT12C,Lagria villosa,Coleoptera: Tenebrionidae (Lagriinae),minor/occasional; low economic importance,47,7,13,67
+INSECT12C,Rhammatocerus schistocercoides,Orthoptera: Acrididae,occasional pest (outbreaks in crops/pastures),27,3,7,37
+INSECT12C,Nezara viridula (nymph),Hemiptera: Pentatomidae,pest (soybean),18,2,3,23
+Cotton Insect Image Dataset,Agriotes spp.,Coleoptera: Elateridae,pest (wireworms),17,3,5,25
+Cotton Insect Image Dataset,Anthonomus grandis (adult),Coleoptera: Curculionidae,"pest (cotton boll weevil, key)",18,2,5,25
+Cotton Insect Image Dataset,Miridae,Hemiptera: Miridae,pest (plant bugs),17,3,5,25
+Cotton Insect Image Dataset,Pectinophora gossypiella (adult),Lepidoptera: Gelechiidae,"pest (pink bollworm, key)",10,1,3,14
+Cotton Insect Image Dataset,Spodoptera littoralis (adult),Lepidoptera: Noctuidae,pest (cotton leafworm),18,2,5,25
+Cotton Insect Image Dataset,Tetranychus urticae,Acari: Tetranychidae,pest (spider mite; not an insect),17,3,5,25
+Cotton Insect Image Dataset,Thrips tabaci,Thysanoptera: Thripidae,pest,17,3,5,25
+Cotton Insect Image Dataset,Aphididae,Hemiptera: Aphididae,pest (aphids),17,2,5,24
+Cotton Insect Image Dataset,Bemisia tabaci,Hemiptera: Aleyrodidae,pest (whitefly),18,2,5,25
+Cotton Insect Image Dataset,Earias insulana (adult),Lepidoptera: Nolidae,pest (spiny bollworm),18,2,5,25
+Cotton Insect Image Dataset,Helicoverpa armigera (adult),Lepidoptera: Noctuidae,"pest (cotton bollworm, key)",17,3,5,25
+Cotton Insect Image Dataset,Chrysopidae,Neuroptera: Chrysopidae,natural enemy (lacewings),18,2,5,25
+Cotton Insect Image Dataset,Coccinellidae,Coleoptera: Coccinellidae,natural enemy (lady beetles),17,3,5,25
+Cotton Insect Image Dataset,Nabidae,Hemiptera: Nabidae,natural enemy (damsel bugs),17,3,5,25
+Cotton Insect Image Dataset,Anthonomus grandis (larva),Coleoptera: Curculionidae,"pest (cotton boll weevil, key)",5,1,2,8
+Cotton Insect Image Dataset,Pectinophora gossypiella (larva),Lepidoptera: Gelechiidae,"pest (pink bollworm, key)",4,1,1,6
+Cotton Insect Image Dataset,Spodoptera littoralis (larva),Lepidoptera: Noctuidae,pest (cotton leafworm),18,2,5,25
+Cotton Insect Image Dataset,Earias insulana (larva),Lepidoptera: Nolidae,pest (spiny bollworm),9,1,2,12
+Cotton Insect Image Dataset,Helicoverpa armigera (larva),Lepidoptera: Noctuidae,"pest (cotton bollworm, key)",17,3,5,25
+Wheat Coccinellid,Coccinellidae,Coleoptera: Coccinellidae,natural enemy (lady beetles),1529,224,442,2195

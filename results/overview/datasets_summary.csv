@@ -1,0 +1,14 @@
+Characteristic,INSECT12C,Cotton Insect Image Dataset,Wheat Coccinellid
+Images,1800,414,2133
+Annotated objects,2757,414,2195
+Classes,12,19,1
+Objects per image (mean / max),1.53 / 7,1.00 / 1,1.05 / 4
+Images without objects,0,0,35
+Images with >1 object,569 (31.6%),0 (0.0%),92 (4.3%)
+Images with >1 class,424,0,0
+"Image size, median (W x H)",600 x 800,1024 x 768,640 x 640
+Image long side (min-max),800-800,225-1118,640-640
+"Relative box area, median",0.0059,0.3395,0.0052
+Objects per class (min-max),23-836,6-25,2195-2195
+Imbalance ratio (max/min),36.35,4.17,1.00
+Train / Val / Test images,1260 / 180 / 360,289 / 42 / 83,1493 / 213 / 427

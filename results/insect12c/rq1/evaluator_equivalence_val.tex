@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Native vs. common (pycocotools) validation mAP@50:95 of the selected checkpoints.}
+\label{tab:equiv}
+\begin{tabular}{lrrrl}
+\toprule
+model & native\_val\_mAP50\_95 & common\_val\_mAP50\_95 & abs\_diff\_pp & native\_metric \\
+\midrule
+YOLOv8-S & 0.503280 & 0.504763 & 0.148267 & Ultralytics DetMetrics fitness = mAP50-95 (w=[0,0,0,1]); val conf=0.001 iou=0.7, rect val batches \\
+YOLO26-S & 0.479230 & 0.464182 & -1.504813 & Ultralytics DetMetrics fitness = mAP50-95 (w=[0,0,0,1]); val conf=0.001 iou=0.7, rect val batches \\
+D-FINE-S & 0.504817 & 0.504816 & -0.000154 & D-FINE CocoEvaluator (faster-coco-eval) AP@[.50:.95], EMA weights, maxDets 100, 300 top queries \\
+RF-DETR-S & 0.576824 & 0.573595 & -0.322895 & rfdetr COCOEvalCallback mAP@50:95 (EMA weights), eval\_max\_dets=100 \\
+\bottomrule
+\end{tabular}
+\end{table}

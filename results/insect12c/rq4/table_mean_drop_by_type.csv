@@ -1,0 +1,13 @@
+model,type,abs_drop_pp,rel_drop_pct
+D-FINE-S,Brightness reduction,2.51,5.74
+D-FINE-S,Gaussian blur,25.23,57.62
+D-FINE-S,Resolution reduction,17.74,40.52
+RF-DETR-S,Brightness reduction,3.11,5.88
+RF-DETR-S,Gaussian blur,23.85,45.15
+RF-DETR-S,Resolution reduction,13.51,25.58
+YOLO26-S,Brightness reduction,0.96,2.07
+YOLO26-S,Gaussian blur,25.47,54.94
+YOLO26-S,Resolution reduction,14.95,32.24
+YOLOv8-S,Brightness reduction,0.1,0.22
+YOLOv8-S,Gaussian blur,24.97,56.58
+YOLOv8-S,Resolution reduction,15.01,34.01

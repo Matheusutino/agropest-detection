@@ -1,0 +1,5 @@
+Model,Params (M),"Forward (ms/img, mean)","Forward (ms/img, median)","End-to-end (ms/img, mean)","End-to-end (ms/img, median)","Throughput (img/s, e2e, bs=1)","Throughput (img/s, forward, bs=1)",Inference peak GPU mem (MB),Training peak GPU mem (MB),Training time (min),Training time per epoch (s),Epochs run,Best epoch,Optimizer updates,Physical batch,Grad. accumulation,GPU load (other jobs) before bench
+YOLOv8-S,11.14,4.55,4.55,6.02,6.02,166.1,219.7,66.0,2164.0,6.6,3.9,100,91,1900,16,1,"0 %, 7233 MiB"
+YOLO26-S,9.96,6.8,6.78,7.88,7.86,126.9,147.1,109.0,3014.0,4.4,4.3,62,47,1178,16,1,"77 %, 7233 MiB"
+D-FINE-S,10.24,17.53,17.23,23.78,23.67,42.1,57.0,98.0,5243.0,20.7,12.4,100,90,1800,16,1,"0 %, 5902 MiB"
+RF-DETR-S,31.86,15.76,15.74,19.03,19.07,52.6,63.4,225.0,2762.0,17.9,23.8,45,30,854,4,4,"60 %, 7233 MiB"

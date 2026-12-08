@@ -1,0 +1,4 @@
+split,images,objects,proportion
+train,1260,1919,0.7
+val,180,272,0.1
+test,360,566,0.2
